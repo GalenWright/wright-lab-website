@@ -18,7 +18,7 @@ marketing:
     site_type: Organization
     local_business_type: 'Academic'
     org_name: 'Wright Lab'
-    description: 'The Wright Lab studies genomics, neurogenomics, human genetics, genetic modifiers, DNA repair, brain organoids, long-read sequencing, single-cell and spatial omics, and emerging computational methods in neurological disease.'
+    description: 'The Wright Lab at the University of Manitoba studies neurogenomics, human genetics, genetic modifiers, DNA repair, brain organoids, long-read sequencing, single-cell and spatial omics, and computational genomics in neurological disease.'
     twitter: 'GalenWright'
   analytics:
     google_analytics: ''
