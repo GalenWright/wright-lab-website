@@ -21,4 +21,7 @@ jobs:
           extended: true
 
       - name: Build site
-        run: hugo --gc --minify
+        run: hugo --gc --minify --printPathWarnings --panicOnWarning
+
+      - name: Check generated links and publication metadata
+        run: python3 scripts/check_site.py --public-dir public --base-url https://galenwrightlab.com/

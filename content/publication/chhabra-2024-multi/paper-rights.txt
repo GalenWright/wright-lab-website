@@ -1,0 +1,28 @@
+A multi-centre, tolerability study of a cannabidiol-enriched Cannabis Herbal Extract for chronic headaches in adolescents: The CAN-CHA protocol
+
+Authors: Manik Chhabra; Evan C. Lewis; Robert Balshaw; Breanne Stewart; Zina Zaslawski; Trinity Lowthian; Zahra Alidina; Melila Chesick-Gordis; Wenli Xie; Britt I. Drögemöller; Galen E. B. Wright; Kathryn A. Birnie; Katelynn E. Boerner; Vivian W. L. Tsang; Samantha Lee Irwin; Daniela Pohl; Alexander G. Weil; Erick Sell; Erika Penz; Amy Robson-MacKay; Sophia Mbabaali; Stephanie Blackman; Shanlea Gordon; Jane Alcorn; Richard J. Huntsman; Tim F. Oberlander; G. Allen Finley; Lauren E. Kelly
+Journal / source: PLOS ONE
+Publication year in website record: 2024
+DOI: https://doi.org/10.1371/journal.pone.0290185
+Website: https://galenwrightlab.com/publication/chhabra-2024-multi/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0290185
+
+Assessment: The publisher article copyright statement permits redistribution with credit. The PDF licence hyperlink resolves to CC BY 4.0.
+
+PDF source / candidate: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0290185&type=printable
+File in this package: ready-to-add/content/publication/chhabra-2024-multi/paper.pdf
+SHA-256: 4233d04ccf3aefb97b1e163857597e8ed875be7778e6ccd4aa4c7141587335ef
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: A multi-centre, tolerability study of a cannabidiol-enriched Cannabis Herbal Extract for chronic headaches in adolescents: The CAN-CHA protocol. Manik Chhabra; Evan C. Lewis; Robert Balshaw; Breanne Stewart; Zina Zaslawski; Trinity Lowthian; Zahra Alidina; Melila Chesick-Gordis; Wenli Xie; Britt I. Drögemöller; Galen E. B. Wright; Kathryn A. Birnie; Katelynn E. Boerner; Vivian W. L. Tsang; Samantha Lee Irwin; Daniela Pohl; Alexander G. Weil; Erick Sell; Erika Penz; Amy Robson-MacKay; Sophia Mbabaali; Stephanie Blackman; Shanlea Gordon; Jane Alcorn; Richard J. Huntsman; Tim F. Oberlander; G. Allen Finley; Lauren E. Kelly. PLOS ONE (2024). https://doi.org/10.1371/journal.pone.0290185. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,43 +1,82 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'CYP2D6 as a treatment decision aid for ER-positive non-metastatic breast cancer
-  patients: a systematic review with accompanying clinical practice guidelines'
+doi: 10.1007/s10549-018-5027-0
+title: 'CYP2D6 as a treatment decision aid for ER-positive non-metastatic breast cancer patients: a systematic
+  review with accompanying clinical practice guidelines'
 subtitle: ''
-summary: ''
+summary: This systematic review evaluates evidence linking CYP2D6 variation to outcomes of tamoxifen treatment
+  for estrogen receptor-positive breast cancer. It develops accompanying pharmacogenetic recommendations
+  and examines how incomplete genotyping can contribute to conflicting study results.
 authors:
-- Britt I Drögemöller*
-- Galen EB Wright*
+- Britt I Drögemöller
+- admin
 - Joanne Shih
-- Jose G Monzon
+- José G Monzon
 - Karen A Gelmon
-- Colin JD Ross
+- Colin J D Ross
 - Ursula Amstutz
 - Bruce C Carleton
-tags: []
+- CPNDS Clinical Recommendations Group
+tags:
+- Pharmacogenomics
+- Breast cancer
+- CYP2D6
+- Systematic review
 categories: []
-date: '2018-01-01'
-lastmod: 2022-12-12T11:58:23-06:00
+date: '2019-02-15'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:23.098131Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Breast Cancer Research and Treatment*'
+author_display_names:
+- Britt I Drögemöller
+- Galen E B Wright
+- Joanne Shih
+- Jose G Monzon
+- Karen A Gelmon
+- Colin J D Ross
+- Ursula Amstutz
+- Bruce C Carleton
+- CPNDS Clinical Recommendations Group
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Organization
+author_notes:
+- Equal contribution
+- Equal contribution
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+publisher: Springer Science and Business Media LLC
+citation_publication_date: 2019/02/15
+publication_date_precision: day
+publication_date_display: February 15, 2019
+publication_date: '2019-02-15'
+publication_online_date: '2018-11-08'
+volume: '173'
+issue: '3'
+pages: 521-532
 ---
+
+## Study overview
+
+This systematic review evaluates evidence linking CYP2D6 variation to outcomes of tamoxifen treatment for estrogen receptor-positive breast cancer. It develops accompanying pharmacogenetic recommendations and examines how incomplete genotyping can contribute to conflicting study results.

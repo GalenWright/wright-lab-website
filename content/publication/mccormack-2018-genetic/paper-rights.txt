@@ -1,0 +1,30 @@
+Genetic variation in CFH predicts phenytoin-induced maculopapular exanthema in European-descent patients
+
+Authors: Mark McCormack; Hongsheng Gui; Andrés Ingason; Doug Speed; Galen E.B. Wright; Eunice J. Zhang; Rodrigo Secolin; Clarissa Yasuda; Maxwell Kwok; Stefan Wolking; Felicitas Becker; Sarah Rau; Andreja Avbersek; Kristin Heggeli; Costin Leu; Chantal Depondt; Graeme J. Sills; Anthony G. Marson; Pauls Auce; Martin J. Brodie; Ben Francis; Michael R. Johnson; Bobby P.C. Koeleman; Pasquale Striano; Antonietta Coppola; Federico Zara; Wolfram S. Kunz; Josemir W. Sander; Holger Lerche; Karl Martin Klein; Sarah Weckhuysen; Martin Krenn; Lárus J. Gudmundsson; Kári Stefánsson; Roland Krause; Neil Shear; Colin J.D. Ross; Norman Delanty; EPIGEN Consortium; Munir Pirmohamed; Bruce C. Carleton; Canadian Pharmacogenomics Network for Drug Safety; Fernando Cendes; Iscia Lopes-Cendes; Wei-ping Liao; Terence J. O'Brien; Sanjay M. Sisodiya; EpiPGX Consortium; Stacey Cherny; Patrick Kwan; Larry Baum; International League Against Epilepsy Consortium on Complex Epilepsies; Gianpiero L. Cavalleri
+Journal / source: Neurology
+Publication year in website record: 2018
+DOI: https://doi.org/10.1212/wnl.0000000000004853
+Website: https://galenwrightlab.com/publication/mccormack-2018-genetic/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher article pages e332-e341, extracted without content changes
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo.
+
+Evidence:
+https://n.neurology.org/content/neurology/90/4/e332.full.pdf
+
+Assessment: The first page explicitly licences the full-length article under CC BY 4.0. Europe PMC supplied an 11-page PDF: pages1-10 contain the complete article (e332-e341), while page11 is a separate short-form summary with AAN copyright and no CC notice. Only original article pages1-10 are included in the collection; all ten pages were rendered before/after extraction and are pixel-identical. Extraction is recorded in PDF metadata. The separately copyrighted summary is excluded.
+
+PDF source / candidate: https://europepmc.org/articles/PMC5798660?pdf=render
+File in this package: ready-to-add/content/publication/mccormack-2018-genetic/paper.pdf
+SHA-256: eae171d0aa7de77ef1fc4f211bc460dbfc1b7004d906dd55fbdebecdec69458c
+
+Next action: Ready to host the article-only extract with attribution and CC BY link. Note the extract excludes an appended publisher summary. Link the 2018 correction alongside the article.
+
+Published correction: https://doi.org/10.1212/WNL.0000000000006483
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Genetic variation in CFH predicts phenytoin-induced maculopapular exanthema in European-descent patients. Mark McCormack; Hongsheng Gui; Andrés Ingason; Doug Speed; Galen E.B. Wright; Eunice J. Zhang; Rodrigo Secolin; Clarissa Yasuda; Maxwell Kwok; Stefan Wolking; Felicitas Becker; Sarah Rau; Andreja Avbersek; Kristin Heggeli; Costin Leu; Chantal Depondt; Graeme J. Sills; Anthony G. Marson; Pauls Auce; Martin J. Brodie; Ben Francis; Michael R. Johnson; Bobby P.C. Koeleman; Pasquale Striano; Antonietta Coppola; Federico Zara; Wolfram S. Kunz; Josemir W. Sander; Holger Lerche; Karl Martin Klein; Sarah Weckhuysen; Martin Krenn; Lárus J. Gudmundsson; Kári Stefánsson; Roland Krause; Neil Shear; Colin J.D. Ross; Norman Delanty; EPIGEN Consortium; Munir Pirmohamed; Bruce C. Carleton; Canadian Pharmacogenomics Network for Drug Safety; Fernando Cendes; Iscia Lopes-Cendes; Wei-ping Liao; Terence J. O'Brien; Sanjay M. Sisodiya; EpiPGX Consortium; Stacey Cherny; Patrick Kwan; Larry Baum; International League Against Epilepsy Consortium on Complex Epilepsies; Gianpiero L. Cavalleri. Neurology (2018). https://doi.org/10.1212/wnl.0000000000004853. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ This file contains the complete published article (e332-e341), extracted without content changes from a file that also contained a separate publisher summary. See the correction: https://doi.org/10.1212/WNL.0000000000006483.

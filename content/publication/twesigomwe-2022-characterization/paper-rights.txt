@@ -1,0 +1,31 @@
+Characterization of CYP2D6 Pharmacogenetic Variation in Sub-Saharan African Populations
+
+Authors: David Twesigomwe; Britt I. Drögemöller; Galen E.B. Wright; Clement Adebamowo; Godfred Agongo; Palwendé R. Boua; Mogomotsi Matshaba; Maria Paximadis; Michèle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Zané Lombard; Scott Hazelhurst
+Journal / source: Clinical Pharmacology & Therapeutics
+Publication year in website record: 2023
+DOI: https://doi.org/10.1002/cpt.2749
+Website: https://galenwrightlab.com/publication/twesigomwe-2022-characterization/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher PDF / version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under the article's open licence.
+
+Evidence:
+https://ascpt.onlinelibrary.wiley.com/doi/10.1002/cpt.2749
+https://api.crossref.org/works/10.1002/cpt.2749
+
+Assessment: The final publisher PDF and article XML explicitly permit redistribution under Creative Commons Attribution, and publisher Crossref metadata specifies CC BY 4.0. Selected PMC version 2 is the final published PDF; PMC version 1 is an author manuscript.
+
+PDF source / candidate: https://pmc-oa-opendata.s3.amazonaws.com/PMC9957841.2/PMC9957841.2.pdf?md5=a55a7b424103888d07d3d57331b9ddb9
+File in this package: ready-to-add/content/publication/twesigomwe-2022-characterization/paper.pdf
+SHA-256: 634496130235f9a2a2bdf44d76045dd01f9d33a269544d5c4823ad822eaa2a4d
+
+Next action: Upload the downloaded publisher PDF with attribution and CC BY 4.0 licence link. Keep the existing publication slug; the article appeared online in 2022 and in the March 2023 issue.
+
+Download source credit: PubMed Central, U.S. National Library of Medicine; retrieved 1 December 2026.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Characterization of CYP2D6 Pharmacogenetic Variation in Sub-Saharan African Populations. David Twesigomwe; Britt I. Drögemöller; Galen E.B. Wright; Clement Adebamowo; Godfred Agongo; Palwendé R. Boua; Mogomotsi Matshaba; Maria Paximadis; Michèle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Zané Lombard; Scott Hazelhurst. Clinical Pharmacology & Therapeutics (2023). https://doi.org/10.1002/cpt.2749. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

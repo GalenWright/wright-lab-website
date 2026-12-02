@@ -31,6 +31,12 @@ interests:
 #    institution: University of x
 #    year: 202x
 
+education:
+  courses:
+  - course: B.Sc. in Genetics (with Distinction)
+    institution: University of Manitoba
+    year: 2024
+
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -64,7 +70,8 @@ user_groups:
 - Alumni
 
 ---
-In the Wright Lab, I am currently studying CANVAS, an unresolved hereditary late-onset ataxia, employing gene expression data (RNA-seq), quantifying gene expression signatures, producing bioinformatic analyses, using bulk RNA-seq deconvolution software, etc. I'm currently completing my undergraduate degree in genetics. I'm entering my fourth year at the University of Manitoba. My research interests include neurodegenerative disorders and gene therapy.
+
+Gabrielle used RNA sequencing to study gene expression in the Wright Lab. The work included quantifying gene expression signatures, performing bioinformatic analyses, and using bulk RNA-seq deconvolution software. During the placement, Gabrielle was an undergraduate student in Genetics at the University of Manitoba. Gabrielle graduated with a B.Sc. in Genetics with Distinction from the University of Manitoba in 2024. Research interests include neurodegenerative disorders and gene therapy.
 
 **Hobbies:**
 - Soccer

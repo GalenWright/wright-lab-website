@@ -1,41 +1,61 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'Elucidation of CYP2D6 genetic diversity in a unique African population: implications
-  for the future application of pharmacogenetics in the Xhosa population'
+doi: 10.1111/j.1469-1809.2010.00585.x
+title: 'Elucidation of CYP2D6 Genetic Diversity in a Unique African Population: Implications for the Future
+  Application of Pharmacogenetics in the Xhosa Population'
 subtitle: ''
-summary: ''
+summary: This study characterizes CYP2D6 diversity in the South African Xhosa population and develops
+  a genotyping strategy informed by local sequence variation. It identifies a distinctive allele distribution
+  and two previously unreported alleles relevant to future pharmacogenetic research.
 authors:
-- Galen EB Wright
+- admin
 - Dana JH Niehaus
 - Britt I Drögemöller
 - Liezl Koen
 - Andrea Gaedigk
 - Louise Warnich
-tags: []
+tags:
+- Pharmacogenomics
+- CYP2D6
+- African genomics
 categories: []
-date: '2010-01-01'
-lastmod: 2022-12-12T11:58:18-06:00
+date: '2010-07-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:18.324526Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Annals of Human Genetics*'
+author_display_names:
+- Galen E. B. Wright
+- Dana J. H. Niehaus
+- Britt I. Drögemöller
+- Liezl Koen
+- Andrea Gaedigk
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Wiley
+citation_publication_date: 2010/07
+publication_date_precision: month
+publication_date_display: July 2010
+publication_online_date: '2010-06-17'
+volume: '74'
+issue: '4'
+pages: 340-350
 ---
+
+## Study overview
+
+This study characterizes CYP2D6 diversity in the South African Xhosa population and develops a genotyping strategy informed by local sequence variation. It identifies a distinctive allele distribution and two previously unreported alleles relevant to future pharmacogenetic research.

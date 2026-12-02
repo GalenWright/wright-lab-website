@@ -76,7 +76,8 @@ user_groups:
 - Co-supervised Alumni
 
 ---
-I am a Postdoctoral Research Fellow at Stellenbosch University, South Africa, who has been awarded a Mitacs Globalink internship in the Drögemöller lab (co-supervised by the Wright Lab). I previously completed my M.Sc. in Biochemistry and Ph.D. in Physiological Sciences at Stellenbosch University, South Africa. My main research areas include cancer, immunity, pharmacogenetics, and personalized medicine.
+
+Niel undertook a Mitacs Globalink internship in the Drögemöller Lab, co-supervised by the Wright Lab, as a Postdoctoral Research Fellow from Stellenbosch University, South Africa. Niel previously completed an M.Sc. in Biochemistry and a Ph.D. in Physiological Sciences at Stellenbosch University. Research interests include cancer, immunity, pharmacogenetics, and personalized medicine.
 
 **Hobbies:**
 - Adventure motorcycling

@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: Biological Technician (Data Analyst)
+role: Former Biological Technician (Data Analyst)
 
 # Organizations/Affiliations
 organizations:
@@ -20,7 +20,7 @@ organizations:
   url: "https://umanitoba.ca/medicine/medicine/department-biochemistry-and-medical-genetics"
   
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Former Biological Technician co-supervised by the Drögemöller and Wright Labs.
 
 # List each interest with a dash
 interests:
@@ -30,7 +30,7 @@ interests:
 
 education:
   courses:
-  - course: B.Sc. Combined Major Microbiology & Immunology and Computer Science)
+  - course: B.Sc. Combined Major in Microbiology, Immunology, and Computer Science
     institution: University of British Columbia
     year: 2022
 
@@ -64,10 +64,11 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Co-supervised Team
+- Co-supervised Alumni
 
 ---
-John is a Biological Technician for the University of Manitoba for the Drögemöller and Wright Labs. John graduated with a B.Sc. Combined Major in Microbiology, Immunology, and Computer Science from the University of British Columbia in 2022.
+
+John was a Biological Technician at the University of Manitoba, co-supervised by the Drögemöller and Wright Labs. John joined the labs in February 2024. John graduated with a B.Sc. Combined Major in Microbiology, Immunology, and Computer Science from the University of British Columbia in 2022.
 
 **Hobbies:**
 - Reading

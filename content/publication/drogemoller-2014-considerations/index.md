@@ -1,38 +1,51 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Considerations for rare variants in drug metabolism genes and the clinical
-  implications
+doi: 10.1517/17425255.2014.903239
+title: Considerations for rare variants in drug metabolism genes and the clinical implications
 subtitle: ''
-summary: ''
+summary: This review examines how rare genetic variants can influence drug metabolism and why studies
+  focused on common variants miss part of the picture. It discusses sequencing, interpretation, and evidence
+  collection as routes toward more complete pharmacogenetic guidance.
 authors:
 - Britt I Drögemöller
-- Galen EB Wright
+- admin
 - Louise Warnich
-tags: []
+tags:
+- Pharmacogenomics
+- Rare variants
+- Drug metabolism
 categories: []
-date: '2014-01-01'
-lastmod: 2022-12-12T11:58:20-06:00
+date: '2014-06-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:20.333497Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Expert Opinion on Drug Metabolism & Toxicology*'
+author_display_names:
+- Britt I Drögemöller
+- Galen EB Wright
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+publisher: Informa UK Limited
+citation_publication_date: 2014/06
+publication_date_precision: month
+publication_date_display: June 2014
+publication_online_date: '2014-03-28'
+volume: '10'
+issue: '6'
+pages: 873-884
 ---
+
+## Study overview
+
+This review examines how rare genetic variants can influence drug metabolism and why studies focused on common variants miss part of the picture. It discusses sequencing, interpretation, and evidence collection as routes toward more complete pharmacogenetic guidance.

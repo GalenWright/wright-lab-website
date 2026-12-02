@@ -1,30 +1,26 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "Lab Event: Rock climbing"
-subtitle: ""
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2022-12-15
-lastmod: 2022-12-15
-featured: false
+title: The lab celebrates the end of the year with rock climbing
+subtitle: ''
+summary: We celebrate the end of the year with a group rock-climbing outing.
+date: '2022-12-15'
+lastmod: '2022-12-15'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Lab life
+tags:
+- Lab life
+- Team events
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-We had a great year-end lab event last week! The group decided on rock climbing - it was really fun and we had the place to ourselves 🧗‍♀️ Looking forward to more science and collaboration in the New Year! 
+
+We had a great year-end lab event last week! The group chose rock climbing, and we had the place to ourselves. 🧗‍♀️
+
+We look forward to more science and collaboration in the new year!

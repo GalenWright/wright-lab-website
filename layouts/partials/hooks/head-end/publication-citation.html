@@ -1,0 +1,54 @@
+{{/* Highwire citation metadata for individual publication pages only.
+     Date precision comes from the paper, never the repository import date. */}}
+{{- if and .IsPage (eq .Section "publication") -}}
+  {{- $page := . -}}
+  {{- $title := .Title | plainify | htmlUnescape -}}
+<meta name="citation_title" content="{{ $title }}">
+  {{- range partial "functions/get_publication_author_names" . }}
+<meta name="citation_author" content="{{ . }}">
+  {{- end -}}
+  {{- with .Params.citation_publication_date }}
+<meta name="citation_publication_date" content="{{ . }}">
+  {{- else }}
+<meta name="citation_publication_date" content="{{ .Date.Format "2006" }}">
+  {{- end -}}
+  {{- with .Params.doi }}
+<meta name="citation_doi" content="{{ . }}">
+  {{- end -}}
+  {{- $pub_types := .Params.publication_types | default slice -}}
+  {{- if or (in $pub_types "article-journal") (in $pub_types "2") -}}
+    {{- with .Params.publication }}
+<meta name="citation_journal_title" content="{{ . | markdownify | plainify | htmlUnescape }}">
+    {{- end -}}
+  {{- else if in $pub_types "chapter" -}}
+    {{- with .Params.publication }}
+<meta name="citation_book_title" content="{{ . | markdownify | plainify | htmlUnescape }}">
+    {{- end -}}
+  {{- end -}}
+  {{- with .Params.volume }}
+<meta name="citation_volume" content="{{ . }}">
+  {{- end -}}
+  {{- with .Params.issue }}
+<meta name="citation_issue" content="{{ . }}">
+  {{- end -}}
+  {{- $first_page := .Params.first_page | default "" -}}
+  {{- $last_page := .Params.last_page | default "" -}}
+  {{- with .Params.pages -}}
+    {{- $page_range := split (replaceRE "[-–—]+" "-" (printf "%v" .)) "-" -}}
+    {{- $first_page = $first_page | default (index $page_range 0) -}}
+    {{- if eq (len $page_range) 2 -}}
+      {{- $last_page = $last_page | default (index $page_range 1) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $first_page = $first_page | default .Params.article_number -}}
+  {{- with $first_page }}
+<meta name="citation_firstpage" content="{{ . }}">
+  {{- end -}}
+  {{- with $last_page }}
+<meta name="citation_lastpage" content="{{ . }}">
+  {{- end -}}
+  {{- $pdf := partial "functions/get_publication_pdf" $page -}}
+  {{- with $pdf.citation_url }}
+<meta name="citation_pdf_url" content="{{ . }}">
+  {{- end -}}
+{{- end -}}

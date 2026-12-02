@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: M.Sc. Student
+role: M.Sc. Graduate (2024)
 
 # Organizations/Affiliations
 organizations:
@@ -20,7 +20,7 @@ organizations:
   url: "https://manitobaneuroscience.ca/"
   
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Completed an M.Sc. in Pharmacology and Therapeutics in December 2024, focusing on computational biology.
 
 # List each interest with a dash
 interests:
@@ -30,6 +30,9 @@ interests:
 
 education:
   courses:
+  - course: M.Sc. in Pharmacology and Therapeutics
+    institution: University of Manitoba
+    year: 2024
   - course: B.Sc. in Biomedical Engineering
     institution: Makerere University
     year: 2019
@@ -64,14 +67,37 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Team
+- Alumni
 
 ---
-I am an M.Sc. student in the Department of Pharmacology and Therapeutics at the University of Manitoba, focusing on computational biology. My undergraduate training was in Biomedical Engineering. I am passionate about seeing the increased application of bioinformatics in low- and middle-income countries. I am interested in the clinical translation of bioinformatics research through the discovery of novel treatments for diseases like malaria and non-communicable diseases that are overwhelming the already strained healthcare system of resource-constrained countries through the use of bioinformatics tools.
 
-**Awards/fellowships:**
-- Graduate Enhancement of Tri-Agency Stipends (GETS) Program Award
-- Research Manitoba Masters Studentship
+Lucy completed an M.Sc. in the Department of Pharmacology and Therapeutics at the University of Manitoba in December 2024, focusing on computational biology. Lucy’s undergraduate training was in Biomedical Engineering. Lucy is passionate about increasing the application of bioinformatics in low- and middle-income countries, with an interest in translating bioinformatics research into new treatments for malaria and non-communicable diseases that place pressure on resource-constrained healthcare systems.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2024:** Faculty of Graduate Studies Research Completion Scholarship.
+- **2023:** International Graduate Student Bursary.
+- **2023:** Rady Faculty of Health Sciences Graduate Stipend.
+- **2023:** Research Manitoba Master’s Studentship.
+
+### Presentation awards and other recognitions
+
+- **2025:** College of Medicine nomination for the University of Manitoba Distinguished Master’s Thesis Prize.
+- **2024:** Manitoba Neuroscience Network Conference: Best Master’s Poster.
+
+### Travel awards
+
+- **2024:** Deer Lodge Hospital Staff Association Memorial Fund.
+- **2024:** Nick Shepel Travel Award.
+- **2023:** University of Manitoba Department of Pharmacology and Therapeutics Travel Award.
+- **2023:** University of Manitoba Faculty of Graduate Studies Travel Award.
+- **2023:** University of Manitoba Graduate Student Association Travel Award.
+
+### Additional recognitions
+
+- Graduate Enhancement of Tri-Agency Stipends (GETS) Program Award.
 
 **Hobbies:**
 - Nature walks
@@ -80,4 +106,4 @@ I am an M.Sc. student in the Department of Pharmacology and Therapeutics at the 
 - Sports
 
 **Favourite movie:** 
-- Home 
+- Home

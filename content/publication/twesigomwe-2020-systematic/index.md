@@ -1,41 +1,63 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'A systematic comparison of pharmacogene star allele calling bioinformatics
-  algorithms: a focus on CYP2D6 genotyping'
+doi: 10.1038/s41525-020-0135-2
+url_code: https://github.com/twesigomwedavid/cyp2d6-gt-algorithms
+title: 'A systematic comparison of pharmacogene star allele calling bioinformatics algorithms: a focus
+  on CYP2D6 genotyping'
 subtitle: ''
-summary: ''
+summary: This benchmark compares CYP2D6 star-allele calling algorithms using simulated and reference whole-genome
+  data. It evaluates performance across common and rare alleles, structural variants, sequencing coverage,
+  and consensus calling, documenting strengths and limitations of the tested approaches.
 authors:
 - David Twesigomwe
-- Galen EB Wright
+- admin
 - Britt I Drögemöller
 - Jorge da Rocha
 - Zané Lombard
 - Scott Hazelhurst
-tags: []
+tags:
+- Pharmacogenomics
+- CYP2D6
+- Bioinformatics
+- Benchmarking
 categories: []
-date: '2020-01-01'
-lastmod: 2022-12-12T11:58:24-06:00
+date: '2020-08-03'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:24.808462Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
-publication: '*NPJ genomic medicine*'
+publication: '*npj Genomic Medicine*'
+author_display_names:
+- David Twesigomwe
+- Galen E. B. Wright
+- Britt I. Drögemöller
+- Jorge da Rocha
+- Zané Lombard
+- Scott Hazelhurst
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Springer Science and Business Media LLC
+citation_publication_date: 2020/08/03
+publication_date_precision: day
+publication_date_display: August 3, 2020
+publication_date: '2020-08-03'
+volume: '5'
+issue: '1'
+article_number: '30'
 ---
+
+## Study overview
+
+This benchmark compares CYP2D6 star-allele calling algorithms using simulated and reference whole-genome data. It evaluates performance across common and rare alleles, structural variants, sequencing coverage, and consensus calling, documenting strengths and limitations of the tested approaches.

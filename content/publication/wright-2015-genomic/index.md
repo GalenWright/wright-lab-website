@@ -1,36 +1,44 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Genomic study of congenital insensitivity to pain provides new avenues for
-  the development of analgesics
+doi: 10.1111/cge.12652
+title: Genomic study of congenital insensitivity to pain provides new avenues for the development of analgesics
 subtitle: ''
-summary: ''
+summary: This commentary considers how genomic research on congenital insensitivity to pain may inform
+  the search for new analgesic approaches.
 authors:
-- GEB Wright
-tags: []
+- admin
+tags:
+- Human genetics
+- Pain biology
+- Therapeutic targets
 categories: []
-date: '2015-01-01'
-lastmod: 2022-12-12T11:58:21-06:00
+date: '2015-10-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:20.951763Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Clinical Genetics*'
+author_display_names:
+- G.E.B. Wright
+author_types:
+- Person
+publisher: Wiley
+citation_publication_date: 2015/10
+publication_date_precision: month
+publication_date_display: October 2015
+publication_online_date: '2015-09-16'
+volume: '88'
+issue: '4'
+pages: 342-343
 ---
+
+## Study overview
+
+This commentary considers how genomic research on congenital insensitivity to pain may inform the search for new analgesic approaches.

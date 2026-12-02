@@ -1,37 +1,52 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
+doi: 10.1186/s40246-014-0018-7
 title: Informed consent and ethical re-use of African genomic data
 subtitle: ''
-summary: ''
+summary: This article discusses informed consent for the secondary use of African genomic data. It emphasizes
+  transparent processes and dialogue among stakeholders to support participant protection and the development
+  of shared ethical practice.
 authors:
-- Galen EB Wright
+- admin
 - Adebowale A Adeyemo
 - Nicki Tiffin
-tags: []
+tags:
+- Genomics ethics
+- Informed consent
+- African genomics
+- Data sharing
 categories: []
-date: '2014-01-01'
-lastmod: 2022-12-12T11:58:20-06:00
+date: '2014-10-22'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:20.033385Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Human Genomics*'
+author_display_names:
+- Galen EB Wright
+- Adebowale A Adeyemo
+- Nicki Tiffin
+author_types:
+- Person
+- Person
+- Person
+publisher: Springer Science and Business Media LLC
+citation_publication_date: 2014/10/22
+publication_date_precision: day
+publication_date_display: October 22, 2014
+publication_date: '2014-10-22'
+volume: '8'
+issue: '1'
+article_number: '18'
 ---
+
+## Study overview
+
+This article discusses informed consent for the secondary use of African genomic data. It emphasizes transparent processes and dialogue among stakeholders to support participant protection and the development of shared ethical practice.

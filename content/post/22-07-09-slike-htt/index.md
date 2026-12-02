@@ -1,30 +1,30 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "The group's first paper is published!"
-subtitle: ""
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2022-07-09
-lastmod: 2022-07-09
-featured: false
+title: The lab's first paper is published in Cell Death Discovery
+subtitle: ''
+summary: The lab's first paper, led by Alana Slike, examines huntingtin's role in neurobiological traits beyond Huntington
+  disease.
+date: '2022-07-09'
+lastmod: '2022-07-09'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Publications
+tags:
+- Publications
+- Huntingtin
+- Huntington disease
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-We're excited to share the lab's first paper was published in *Cell Death Discovery*! This study, led by graduate student [Alana Slike](/author/alana-slike/), highlights the beneficial neurogenic role of huntingtin in modifying neurobiological traits in humans (outside of Huntington disease), pointing to roles for the gene in longevity and aging. [Read more here](https://www.nature.com/articles/s41420-022-01114-1).
+
+We're excited to share that the lab's first paper has been published in *Cell Death Discovery*!
+
+Led by graduate student [Alana Slike](/author/alana-slike/), the study highlights the beneficial neurogenic role of huntingtin in modifying neurobiological traits in humans outside of Huntington disease, pointing to roles for the gene in longevity and aging.
+
+[Read the paper](https://www.nature.com/articles/s41420-022-01114-1).

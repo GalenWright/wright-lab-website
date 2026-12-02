@@ -1,12 +1,12 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Characterization of the genetic variation present in CYP3A4 in three South
-  African populations
+doi: 10.3389/fgene.2013.00017
+title: Characterization of the genetic variation present in CYP3A4 in three South African populations
 subtitle: ''
-summary: ''
+summary: This study characterizes CYP3A4 sequence variation in three South African population groups.
+  It identifies distinct population profiles and previously unreported coding variants, providing a foundation
+  for further investigation of their effects on drug metabolism.
 authors:
-- Britt Ingrid Drögemöller
+- Britt I Drögemöller
 - Marieth Plummer
 - Lundi Korkie
 - Gloudi Agenbag
@@ -16,31 +16,63 @@ authors:
 - Stefan Gebhardt
 - Nicol Schneider
 - Antonel Olckers
-- ' others'
-tags: []
+- admin
+- Louise Warnich
+tags:
+- Pharmacogenomics
+- African genomics
+- Drug metabolism
 categories: []
-date: '2013-01-01'
-lastmod: 2022-12-12T11:58:19-06:00
+date: '2013-02-18'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:19.268979Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Frontiers in Genetics*'
+author_display_names:
+- Britt Drögemöller
+- Marieth Plummer
+- Lundi Korkie
+- Gloudi Agenbag
+- Anke Dunaiski
+- Dana Niehaus
+- Liezl Koen
+- Stefan Gebhardt
+- Nicol Schneider
+- Antonel Olckers
+- Galen Wright
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Frontiers Media SA
+citation_publication_date: 2013/02/18
+publication_date_precision: day
+publication_date_display: February 18, 2013
+publication_date: '2013-02-18'
+publication_online_date: '2013'
+volume: '4'
+article_number: '17'
 ---
+
+## Study overview
+
+This study characterizes CYP3A4 sequence variation in three South African population groups. It identifies distinct population profiles and previously unreported coding variants, providing a foundation for further investigation of their effects on drug metabolism.

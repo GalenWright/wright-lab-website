@@ -1,0 +1,28 @@
+A systematic comparison of pharmacogene star allele calling bioinformatics algorithms: a focus on CYP2D6 genotyping
+
+Authors: David Twesigomwe; Galen E. B. Wright; Britt I. Drögemöller; Jorge da Rocha; Zané Lombard; Scott Hazelhurst
+Journal / source: npj Genomic Medicine
+Publication year in website record: 2020
+DOI: https://doi.org/10.1038/s41525-020-0135-2
+Website: https://galenwrightlab.com/publication/twesigomwe-2020-systematic/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.nature.com/articles/s41525-020-0135-2
+
+Assessment: The publisher Rights and permissions section and PDF licence statement both identify CC BY 4.0; the attributed reused figure also identifies CC BY 4.0.
+
+PDF source / candidate: https://www.nature.com/articles/s41525-020-0135-2.pdf
+File in this package: ready-to-add/content/publication/twesigomwe-2020-systematic/paper.pdf
+SHA-256: 7baebb7278d620eda4cce9dd5317edff7442eb4c9a73f0e83abd9250f43b45d7
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: A systematic comparison of pharmacogene star allele calling bioinformatics algorithms: a focus on CYP2D6 genotyping. David Twesigomwe; Galen E. B. Wright; Britt I. Drögemöller; Jorge da Rocha; Zané Lombard; Scott Hazelhurst. npj Genomic Medicine (2020). https://doi.org/10.1038/s41525-020-0135-2. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

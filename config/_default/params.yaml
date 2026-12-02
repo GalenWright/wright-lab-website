@@ -43,13 +43,9 @@ header:
 
 footer:
   copyright:
-    notice: '© {year} Me. This work is licensed under {license}'
+    notice: '© {year} Wright Lab. All rights reserved for original site content unless otherwise noted.'
     license:
-      enable: true
-      allow_derivatives: false
-      share_alike: true
-      allow_commercial: false
-
+      enable: false
 # Localization
 
 locale:
@@ -114,3 +110,4 @@ extensions:
 publications:
   date_format: January 2006
   citation_style: apa
+

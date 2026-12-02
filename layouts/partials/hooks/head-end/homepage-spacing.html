@@ -1,0 +1,34 @@
+{{/* Spacing for the homepage introduction only. */}}
+{{- if .IsHome -}}
+<style id="homepage-intro-spacing">
+  #welcome .hero-title {
+    line-height: 1.1;
+  }
+
+  #welcome .cta-btns {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: 0.5rem;
+    row-gap: 0.625rem;
+    margin-top: 0.875rem;
+  }
+
+  #welcome .cta-btns > .btn {
+    margin-bottom: 0 !important;
+  }
+
+  @media (max-width: 767.98px) {
+    #welcome .cta-btns {
+      justify-content: center;
+    }
+  }
+
+  @media (min-width: 1200px) {
+    #welcome .hero-media img {
+      width: 82%;
+      height: auto;
+    }
+  }
+</style>
+{{- end -}}

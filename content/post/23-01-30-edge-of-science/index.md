@@ -1,30 +1,28 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "Galen presents at the Edge of Science"
-subtitle: ""
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2023-01-30T12:16:18-06:00
-lastmod: 2023-01-30T12:16:18-06:00
-featured: false
+title: Galen presents in the Edge of Science and Medicine Seminar Series
+subtitle: ''
+summary: Galen shares new lab results on human genomics and neurological disease outcomes in a Rady Faculty of Health Sciences
+  seminar.
+date: '2023-01-30T12:16:18-06:00'
+lastmod: '2023-01-30T12:16:18-06:00'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Events
+tags:
+- Events
+- Genomics
+- Neurological disorders
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-Galen was invited to present in the Rady Faculty of Health Sciences Edge of Science and Medicine Seminar Series. His presentation, "Using human genomics to understand neurological disease outcomes", included new results coming out of the lab.
+
+Galen was invited to present in the Rady Faculty of Health Sciences Edge of Science and Medicine Seminar Series.
+
+His presentation, *Using human genomics to understand neurological disease outcomes*, included new results from our lab.

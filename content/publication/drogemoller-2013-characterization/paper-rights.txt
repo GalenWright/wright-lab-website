@@ -1,0 +1,28 @@
+Characterization of the genetic variation present in CYP3A4 in three South African populations
+
+Authors: Britt Drögemöller; Marieth Plummer; Lundi Korkie; Gloudi Agenbag; Anke Dunaiski; Dana Niehaus; Liezl Koen; Stefan Gebhardt; Nicol Schneider; Antonel Olckers; Galen Wright; Louise Warnich
+Journal / source: Frontiers in Genetics
+Publication year in website record: 2013
+DOI: https://doi.org/10.3389/fgene.2013.00017
+Website: https://galenwrightlab.com/publication/drogemoller-2013-characterization/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 3.0
+Licence / permission URL: https://creativecommons.org/licenses/by/3.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2013.00017/full
+
+Assessment: The article and PDF explicitly permit redistribution with attribution. The licence link embedded in the original PDF identifies CC BY 3.0.
+
+PDF source / candidate: https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2013.00017/pdf
+File in this package: ready-to-add/content/publication/drogemoller-2013-characterization/paper.pdf
+SHA-256: f13fcbb607e8df2b46731cd4221037ff503664e3ba932e0ba25ca936a93b46f4
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Characterization of the genetic variation present in CYP3A4 in three South African populations. Britt Drögemöller; Marieth Plummer; Lundi Korkie; Gloudi Agenbag; Anke Dunaiski; Dana Niehaus; Liezl Koen; Stefan Gebhardt; Nicol Schneider; Antonel Olckers; Galen Wright; Louise Warnich. Frontiers in Genetics (2013). https://doi.org/10.3389/fgene.2013.00017. Shared under CC BY 3.0. https://creativecommons.org/licenses/by/3.0/

@@ -1,34 +1,29 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "New Funding: Research Manitoba New Investigator Grant"
-subtitle: "Identification of causal genetic variants and genes in neuromuscular disorders"
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2022-09-01
-lastmod: 2022-09-01
-featured: false
+title: Research Manitoba funds our neuromuscular genomics project
+subtitle: Identification of causal genetic variants and genes in neuromuscular disorders
+summary: A $130,000 Research Manitoba New Investigator Grant supports our search for genetic causes of neuromuscular disorders.
+date: '2022-09-01'
+lastmod: '2022-09-01'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Funding
+tags:
+- Funding
+- Genomics
+- Neuromuscular disorders
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-The group received funding ($130,000) for our new project: <i>Identification of causal genetic variants and genes in neuromuscular disorders</i>. 
 
-We will be using whole genome sequencing paired with gene expression information (RNA-seq) to identify pathogenic mutations in individuals affected by neuromuscular disorders. 
+Our lab has received a **$130,000 Research Manitoba New Investigator Grant** for the project *Identification of causal genetic variants and genes in neuromuscular disorders*.
 
-This work is in collaboration with Drs. Patrick Frosk (Clinical Geneticist) and Britt Drögemöller (CRC in <i>Pharamacogenomics and Precision Medicine</i>). 
+We will combine whole-genome sequencing with gene expression information from RNA sequencing (RNA-seq) to identify pathogenic mutations in individuals affected by neuromuscular disorders.
+
+This work is a collaboration with Dr. Patrick Frosk, a clinical geneticist, and Dr. Britt Drögemöller, Canada Research Chair in Pharmacogenomics and Precision Medicine.

@@ -14,6 +14,7 @@ subtitle:
 
 design:
   columns: '1'
+  css_style: "min-height: clamp(240px, 32vw, 440px)"
   background:
     image: winnipeg.jpg
     image_darken: 0
@@ -23,7 +24,5 @@ design:
     text_color_light: true
   spacing:
     padding: ['0', '0', '0', '0']
-advanced:
-  css_class: fullscreen
 ---
 

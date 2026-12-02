@@ -1,41 +1,64 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: A systematic review and analysis of the use of polygenic scores in pharmacogenomics
+doi: 10.1002/cpt.2520
+url_code: https://github.com/Brittdrog/pgx_pgs_systematic_review
+title: A Systematic Review and Analysis of the Use of Polygenic Scores in Pharmacogenomics
 subtitle: ''
-summary: ''
+summary: This systematic review evaluates the use of polygenic scores to study medication response and
+  adverse effects. It identifies gaps in population representation, score construction, reporting, and
+  data availability that limit comparison and application across pharmacogenomic studies.
 authors:
-- Danielle Johnson
+- danielle-johnson
 - MacKenzie AP Wilke
 - Sarah M Lyle
 - Kaarina Kowalec
 - Andrea Jorgensen
-- Galen EB Wright
+- admin
 - Britt I Drögemöller
-tags: []
+tags:
+- Pharmacogenomics
+- Polygenic scores
+- Systematic review
 categories: []
-date: '2022-01-01'
-lastmod: 2022-12-12T11:58:26-06:00
+date: '2022-04-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:26.315363Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Clinical Pharmacology & Therapeutics*'
+author_display_names:
+- Danielle Johnson
+- MacKenzie A.P. Wilke
+- Sarah M. Lyle
+- Kaarina Kowalec
+- Andrea Jorgensen
+- Galen E.B. Wright
+- Britt I. Drögemöller
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Wiley
+citation_publication_date: 2022/04
+publication_date_precision: month
+publication_date_display: April 2022
+publication_online_date: '2022-01-17'
+volume: '111'
+issue: '4'
+pages: 919-930
 ---
+
+## Study overview
+
+This systematic review evaluates the use of polygenic scores to study medication response and adverse effects. It identifies gaps in population representation, score construction, reporting, and data availability that limit comparison and application across pharmacogenomic studies.

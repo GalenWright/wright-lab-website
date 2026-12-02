@@ -1,42 +1,62 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "End of the beginning and public health pharmacogenomics: knowledge in \x16\
-  â\x16\x98Mode 2\x16â\x16\x99and P5 medicine"
+title: 'End of the Beginning and Public Health Pharmacogenomics: Knowledge in ‘Mode 2’ and P5 Medicine'
 subtitle: ''
-summary: ''
+summary: This editorial examines pharmacogenomics as a public-health field shaped by biological, social,
+  and environmental factors. It considers how multidisciplinary and participatory approaches can connect
+  genomic research with population health needs.
 authors:
 - Vural Özdemir
 - Erik Fisher
 - Edward S Dove
 - Hilary Burton
-- Galen EB Wright
+- admin
 - Mario Masellis
 - Louise Warnich
-tags: []
+tags:
+- Pharmacogenomics
+- Public health genomics
+- Research ethics
 categories: []
 date: '2012-01-01'
-lastmod: 2022-12-12T11:58:18-06:00
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:18.801295Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Current Pharmacogenomics and Personalized Medicine*'
+author_display_names:
+- Vural Özdemir
+- Erik Fisher
+- Edward S. Dove
+- Hilary Burton
+- Galen E. B. Wright
+- Mario Masellis
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+doi: 10.2174/1875692111201010001
+publisher: Bentham Science Publishers Ltd.
+citation_publication_date: '2012'
+publication_date_precision: year
+publication_date_display: '2012'
+volume: '10'
+issue: '1'
+pages: 1-6
 ---
+
+## Study overview
+
+This editorial examines pharmacogenomics as a public-health field shaped by biological, social, and environmental factors. It considers how multidisciplinary and participatory approaches can connect genomic research with population health needs.

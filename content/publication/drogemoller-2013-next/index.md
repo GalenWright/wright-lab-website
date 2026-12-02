@@ -1,40 +1,58 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'Next-generation sequencing of pharmacogenes: a critical analysis focusing
-  on schizophrenia treatment'
+title: 'Next-generation sequencing of pharmacogenes: a critical analysis focusing on schizophrenia treatment'
 subtitle: ''
-summary: ''
+summary: This analysis examined sequence features that complicate pharmacogene sequencing, with a focus
+  on genes relevant to schizophrenia treatment. It linked difficult-to-sequence regions to GC content,
+  low-complexity sequence, and related genes or pseudogenes in assessments of the short-read approaches
+  available at the time.
 authors:
 - Britt I Drögemöller
-- Galen EB Wright
+- admin
 - Dana JH Niehaus
 - Robin Emsley
 - Louise Warnich
-tags: []
+tags:
+- Pharmacogenomics
+- Sequencing methods
+- Computational biology
+- Schizophrenia
 categories: []
-date: '2013-01-01'
-lastmod: 2022-12-12T11:58:19-06:00
+date: '2013-12-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:19.421589Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Pharmacogenetics and Genomics*'
+author_display_names:
+- Britt I. Drögemöller
+- Galen E.B. Wright
+- Dana J.H. Niehaus
+- Robin Emsley
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+doi: 10.1097/fpc.0000000000000006
+publisher: Ovid Technologies (Wolters Kluwer Health)
+citation_publication_date: 2013/12
+publication_date_precision: month
+publication_date_display: December 2013
+volume: '23'
+issue: '12'
+pages: 666-674
 ---
+
+## Study overview
+
+This analysis examined sequence features that complicate pharmacogene sequencing, with a focus on genes relevant to schizophrenia treatment. It linked difficult-to-sequence regions to GC content, low-complexity sequence, and related genes or pseudogenes in assessments of the short-read approaches available at the time.

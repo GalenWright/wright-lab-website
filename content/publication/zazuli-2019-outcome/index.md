@@ -1,47 +1,97 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Outcome definition influences the relationship between genetic polymorphisms
-  of ERCC1, ERCC2, SLC22A2 and cisplatin nephrotoxicity in adult testicular cancer
-  patients
+doi: 10.3390/genes10050364
+title: Outcome Definition Influences the Relationship between Genetic Polymorphisms of ERCC1, ERCC2, SLC22A2
+  and Cisplatin Nephrotoxicity in Adult Testicular Cancer Patients
 subtitle: ''
-summary: ''
+summary: This study compares genetic associations with cisplatin-related kidney injury under several clinical
+  outcome definitions. The results show that the definition of nephrotoxicity can change the associations
+  detected, emphasizing the need for consistent phenotyping in pharmacogenomic research.
 authors:
 - Zulfan Zazuli
 - Leila S Otten
 - Britt I Drögemöller
 - Mara Medeiros
-- Jose G Monzon
-- Galen EB Wright
+- José G Monzon
+- admin
 - Christian K Kollmannsberger
 - Philippe L Bedard
 - Zhuo Chen
 - Karen A Gelmon
-- ' others'
-tags: []
+- Nicole McGoldrick
+- Abhijat Kitchlu
+- Susanne J H Vijverberg
+- Rosalinde Masereeuw
+- Colin J D Ross
+- Geoffrey Liu
+- Bruce C Carleton
+- Anke H Maitland-van der Zee
+tags:
+- Pharmacogenomics
+- Cisplatin
+- Kidney injury
 categories: []
-date: '2019-01-01'
-lastmod: 2022-12-12T11:58:23-06:00
+date: '2019-05-10'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:23.716864Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Genes*'
+author_display_names:
+- Zulfan Zazuli
+- Leila S. Otten
+- Britt I. Drögemöller
+- Mara Medeiros
+- Jose G. Monzon
+- Galen E. B. Wright
+- Christian K. Kollmannsberger
+- Philippe L. Bedard
+- Zhuo Chen
+- Karen A. Gelmon
+- Nicole McGoldrick
+- Abhijat Kitchlu
+- Susanne J. H. Vijverberg
+- Rosalinde Masereeuw
+- Colin J. D. Ross
+- Geoffrey Liu
+- Bruce C. Carleton
+- Anke H. Maitland-van der Zee
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: MDPI AG
+citation_publication_date: 2019/05/10
+publication_date_precision: day
+publication_date_display: May 10, 2019
+publication_date: '2019-05-10'
+volume: '10'
+issue: '5'
+article_number: '364'
 ---
+
+## Study overview
+
+This study compares genetic associations with cisplatin-related kidney injury under several clinical outcome definitions. The results show that the definition of nephrotoxicity can change the associations detected, emphasizing the need for consistent phenotyping in pharmacogenomic research.

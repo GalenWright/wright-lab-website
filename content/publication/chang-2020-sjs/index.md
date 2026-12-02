@@ -1,9 +1,9 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'SJS/TEN 2019: from science to translation'
+title: 'SJS/TEN 2019: From science to translation'
 subtitle: ''
-summary: ''
+summary: This meeting report brings together research and patient-care priorities for Stevens–Johnson
+  syndrome and toxic epidermal necrolysis. It highlights collaboration among clinicians, researchers,
+  and patients to improve prevention, diagnosis, and care for these severe adverse reactions.
 authors:
 - Wan-Chun Chang
 - Riichiro Abe
@@ -15,31 +15,238 @@ authors:
 - Agnieszka K Biala
 - Charles Bouchard
 - Gianpiero L Cavalleri
-- ' others'
-tags: []
+- Nicole Chapman
+- James Chodosh
+- Hyon K Choi
+- Ricardo R Cibotti
+- Sherrie J Divito
+- Karen Dewar
+- Ulrike Dehaeck
+- Mahyar Etminan
+- Diane Forbes
+- Esther Fuchs
+- Jennifer L Goldman
+- James H Holmes, IV
+- Elyse A Hope
+- Shuen-Iu Hung
+- Chia-Ling Hsieh
+- Alfonso Iovieno
+- Julienne Jagdeo
+- Mee Kum Kim
+- David M Koelle
+- Mario E Lacouture
+- Sophie Le Pallec
+- Rannakoe J Lehloenya
+- Robyn Lim
+- Angie Lowe
+- Jean McCawley
+- Julie McCawley
+- Robert G Micheletti
+- Maja Mockenhaupt
+- Katie Niemeyer
+- Michael A Norcross
+- Douglas Oboh
+- Cristina Olteanu
+- Helena B Pasieka
+- Jonathan Peter
+- Munir Pirmohamed
+- Michael Rieder
+- Hajirah N Saeed
+- Neil H Shear
+- Christine Shieh
+- Sabine Straus
+- Chonlaphat Sukasem
+- Cynthia Sung
+- Jason A Trubiano
+- Sheng-Ying Tsou
+- Mayumi Ueta
+- Simona Volpi
+- Chen Wan
+- Hongsheng Wang
+- Zhao-Qing Wang
+- Jessica Weintraub
+- Cindy Whale
+- Lisa M Wheatley
+- Sonia Whyte-Croasdaile
+- Kristina B Williams
+- admin
+- Sonia N Yeung
+- Li Zhou
+- Wen-Hung Chung
+- Elizabeth J Phillips
+- Bruce C Carleton
+tags:
+- Pharmacogenomics
+- Adverse drug reactions
+- Stevens–Johnson syndrome
 categories: []
-date: '2020-01-01'
-lastmod: 2022-12-12T11:58:24-06:00
+date: '2020-04-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:24.323180Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
-publication: '*Journal of dermatological science*'
+publication: '*Journal of Dermatological Science*'
+author_display_names:
+- Wan-Chun Chang
+- Riichiro Abe
+- Paul Anderson
+- Wanpen Anderson
+- Michael R. Ardern-Jones
+- Thomas M. Beachkofsky
+- Teresa Bellón
+- Agnieszka K. Biala
+- Charles Bouchard
+- Gianpiero L. Cavalleri
+- Nicole Chapman
+- James Chodosh
+- Hyon K. Choi
+- Ricardo R. Cibotti
+- Sherrie J. Divito
+- Karen Dewar
+- Ulrike Dehaeck
+- Mahyar Etminan
+- Diane Forbes
+- Esther Fuchs
+- Jennifer L. Goldman
+- James H. Holmes, IV
+- Elyse A. Hope
+- Shuen-Iu Hung
+- Chia-Ling Hsieh
+- Alfonso Iovieno
+- Julienne Jagdeo
+- Mee Kum Kim
+- David M. Koelle
+- Mario E. Lacouture
+- Sophie Le Pallec
+- Rannakoe J. Lehloenya
+- Robyn Lim
+- Angie Lowe
+- Jean McCawley
+- Julie McCawley
+- Robert G. Micheletti
+- Maja Mockenhaupt
+- Katie Niemeyer
+- Michael A. Norcross
+- Douglas Oboh
+- Cristina Olteanu
+- Helena B. Pasieka
+- Jonathan Peter
+- Munir Pirmohamed
+- Michael Rieder
+- Hajirah N. Saeed
+- Neil H. Shear
+- Christine Shieh
+- Sabine Straus
+- Chonlaphat Sukasem
+- Cynthia Sung
+- Jason A. Trubiano
+- Sheng-Ying Tsou
+- Mayumi Ueta
+- Simona Volpi
+- Chen Wan
+- Hongsheng Wang
+- Zhao-Qing Wang
+- Jessica Weintraub
+- Cindy Whale
+- Lisa M. Wheatley
+- Sonia Whyte-Croasdaile
+- Kristina B. Williams
+- Galen Wright
+- Sonia N. Yeung
+- Li Zhou
+- Wen-Hung Chung
+- Elizabeth J. Phillips
+- Bruce C. Carleton
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+doi: 10.1016/j.jdermsci.2020.02.003
+publisher: Elsevier BV
+citation_publication_date: 2020/04
+publication_date_precision: month
+publication_date_display: April 2020
+publication_online_date: '2020-03-07'
+volume: '98'
+issue: '1'
+pages: 2-12
 ---
+
+## Study overview
+
+This meeting report brings together research and patient-care priorities for Stevens–Johnson syndrome and toxic epidermal necrolysis. It highlights collaboration among clinicians, researchers, and patients to improve prevention, diagnosis, and care for these severe adverse reactions.

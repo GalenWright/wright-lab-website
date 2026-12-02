@@ -1,46 +1,79 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: The targetable A1 Huntington disease haplotype has distinct Amerindian and
-  European origins in Latin America
+doi: 10.1038/ejhg.2016.169
+title: The targetable A1 Huntington disease haplotype has distinct Amerindian and European origins in
+  Latin America
 subtitle: ''
-summary: ''
+summary: This study characterizes HTT haplotypes in Latin American Huntington disease families and comparison
+  populations. It identifies haplotypes consistent with Indigenous American ancestry and examines their
+  relevance to potential allele-selective huntingtin-lowering approaches.
 authors:
 - Chris Kay
 - Indira Tirado-Hurtado
 - Mario Cornejo-Olivas
 - Jennifer A Collins
-- Galen EB Wright
+- admin
 - Miguel Inca-Martinez
 - Diego Veliz-Otani
 - Maria E Ketelaar
 - Ramy A Slama
 - Colin J Ross
-- ' others'
-tags: []
+- Pilar Mazzetti
+- Michael R Hayden
+tags:
+- Huntington disease
+- Population genetics
+- Allele-selective therapy
 categories: []
-date: '2017-01-01'
-lastmod: 2022-12-12T11:58:22-06:00
+date: '2017-03-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:21.882142Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*European Journal of Human Genetics*'
+author_display_names:
+- Chris Kay
+- Indira Tirado-Hurtado
+- Mario Cornejo-Olivas
+- Jennifer A Collins
+- Galen Wright
+- Miguel Inca-Martinez
+- Diego Veliz-Otani
+- Maria E Ketelaar
+- Ramy A Slama
+- Colin J Ross
+- Pilar Mazzetti
+- Michael R Hayden
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Springer Science and Business Media LLC
+citation_publication_date: 2017/03
+publication_date_precision: month
+publication_date_display: March 2017
+publication_online_date: '2016-12-21'
+volume: '25'
+issue: '3'
+pages: 332-340
 ---
+
+## Study overview
+
+This study characterizes HTT haplotypes in Latin American Huntington disease families and comparison populations. It identifies haplotypes consistent with Indigenous American ancestry and examines their relevance to potential allele-selective huntingtin-lowering approaches.

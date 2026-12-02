@@ -1,46 +1,70 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Pharmacogenomics of vincristine-induced peripheral neuropathy implicates pharmacokinetic
-  and inherited neuropathy genes
+doi: 10.1002/cpt.1179
+title: Pharmacogenomics of Vincristine-Induced Peripheral Neuropathy Implicates Pharmacokinetic and Inherited
+  Neuropathy Genes
 subtitle: ''
-summary: ''
+summary: This study investigates genetic susceptibility to vincristine-related peripheral neuropathy in
+  children with acute lymphoblastic leukemia. Cohort analyses and meta-analysis support previously reported
+  CEP72 findings and implicate additional drug-transport and inherited-neuropathy genes.
 authors:
-- Galen EB Wright
+- admin
 - Ursula Amstutz
 - Britt I Drögemöller
 - Joanne Shih
 - Shahrad R Rassekh
 - Michael R Hayden
 - Bruce C Carleton
-- Colin JD Ross
+- Colin J D Ross
 - Canadian Pharmacogenomics Network for Drug Safety Consortium
-- Henk Visscher
-- ' others'
-tags: []
+tags:
+- Pharmacogenomics
+- Peripheral neuropathy
+- Cancer treatment
 categories: []
-date: '2019-01-01'
-lastmod: 2022-12-12T11:58:22-06:00
+date: '2019-02-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:22.790596Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Clinical Pharmacology & Therapeutics*'
+author_display_names:
+- Galen E.B. Wright
+- Ursula Amstutz
+- Britt I. Drögemöller
+- Joanne Shih
+- Shahrad R. Rassekh
+- Michael R. Hayden
+- Bruce C. Carleton
+- Colin J.D. Ross
+- Canadian Pharmacogenomics Network for Drug Safety Consortium
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Organization
+publisher: Wiley
+citation_publication_date: 2019/02
+publication_date_precision: month
+publication_date_display: February 2019
+publication_online_date: '2018-08-17'
+volume: '105'
+issue: '2'
+pages: 402-410
 ---
+
+## Study overview
+
+This study investigates genetic susceptibility to vincristine-related peripheral neuropathy in children with acute lymphoblastic leukemia. Cohort analyses and meta-analysis support previously reported CEP72 findings and implicate additional drug-transport and inherited-neuropathy genes.

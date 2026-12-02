@@ -1,0 +1,29 @@
+Chromosome 22q11 in a Xhosa schizophrenia population
+
+Authors: Liezl Koen; Dana J H Niehaus; Galen Wright; Louise Warnich; Greetje De Jong; Robin A Emsley; Sumaya Mall
+Journal / source: South African Medical Journal
+Publication year in website record: 2012
+DOI: https://doi.org/10.7196/samj.5326
+Website: https://galenwrightlab.com/publication/koen-2012-chromosome/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: SAMJ author-posting permission (noncommercial)
+Licence / permission URL: https://www.samajournals.co.za/index.php/samj/copyright
+Embargo / timing: No embargo under journal author-posting permission
+
+Evidence:
+https://www.samajournals.co.za/index.php/samj/copyright
+https://www.scielo.org.za/j/samj/a/MXLyZBczgP53TqQfFVgKbHw/?format=pdf&ilang=en&lang=en
+
+Assessment: SAMJ expressly permits authors to place published articles on personal or institutional websites for noncommercial purposes with journal credit. The 2012 PDF itself does not specify a Creative Commons version, so this decision relies on the journal's explicit author-posting permission, not a retroactively assumed CC licence.
+
+PDF source / candidate: https://www.scielo.org.za/j/samj/a/MXLyZBczgP53TqQfFVgKbHw/?format=pdf&ilang=en&lang=en
+File in this package: ready-to-add/content/publication/koen-2012-chromosome/paper.pdf
+SHA-256: b25f493344e8ede48ee8b9f0904b5bd59ce4c3e3ce54dc5ec9c2adef96e53d29
+
+Next action: Add the unchanged PDF. Credit authors and South African Medical Journal and link the DOI and journal permission page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Chromosome 22q11 in a Xhosa schizophrenia population. Liezl Koen; Dana J H Niehaus; Galen Wright; Louise Warnich; Greetje De Jong; Robin A Emsley; Sumaya Mall. South African Medical Journal (2012). https://doi.org/10.7196/samj.5326. Shared under SAMJ author-posting permission (noncommercial). https://www.samajournals.co.za/index.php/samj/copyright

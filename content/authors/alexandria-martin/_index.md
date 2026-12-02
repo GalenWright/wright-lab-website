@@ -30,9 +30,9 @@ interests:
 
 education:
   courses:
-  - course: B.Sc. in Biological Sciences (Cell, Molecular, and Developmental Biology Concentration)
+  - course: B.Sc. Honours in Biological Sciences (Cell, Molecular, and Developmental Biology Concentration)
     institution: University of Manitoba
-    year: In progress
+    year: 2025
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
@@ -67,11 +67,22 @@ user_groups:
 - Co-supervised Alumni
 
 ---
-I am a current B.Sc. undergraduate student in Biological Sciences (Cell, Molecular, and Developmental Biology Concentration) at the University of Manitoba. For my project, I will be analyzing properties of genes implicated in pediatric, adult, and diverse-onset neuromuscular disorders through a co-supervision between the Wright and [Drögemöller Labs](https://www.drogemollerlab.com/). I am particularly interested in research involving computational biology and bioinformatics approaches, molecular and developmental biology, genomics, genetic testing and gene therapy, and neurodegenerative diseases.
 
-**Awards/fellowships:**
-- NSERC Undergraduate Student Research Award (2023)
-- CHRIM Undergraduate Summer Studentship (2023)
+Alexandria worked in the Wright and [Drögemöller Labs](https://www.drogemollerlab.com/) as a co-supervised undergraduate student in Biological Sciences (Cell, Molecular, and Developmental Biology Concentration) at the University of Manitoba. Alexandria graduated with a B.Sc. Honours in Biological Sciences from the University of Manitoba in 2025. The project examined properties of genes implicated in pediatric, adult, and diverse-onset neuromuscular disorders. Alexandria’s research interests include computational biology and bioinformatics, molecular and developmental biology, genomics, genetic testing and gene therapy, and neurodegenerative diseases.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2025:** Huntington Society Undergraduate Summer Fellowship (offered; declined).
+- **2023, 2024, 2025:** NSERC Undergraduate Student Research Award.
+- **2023:** CHRIM Undergraduate Summer Studentship.
+
+### Presentation awards and other recognitions
+
+- **2024:** CHRD: undergraduate honourable mention.
+- **2024:** Dr. Goodbear’s Den oral competition: Best Overall.
+- **2024:** Manitoba Neuroscience Network: undergraduate honourable mention.
 
 **Hobbies:**
 - Digital art

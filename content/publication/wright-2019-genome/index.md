@@ -1,39 +1,52 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Genome-Wide Association Studies of Drug-Induced Liver Injury Make Progress
-  Beyond the HLA Region
+doi: 10.1053/j.gastro.2019.03.076
+title: Genome-Wide Association Studies of Drug-Induced Liver Injury Make Progress Beyond the HLA Region
 subtitle: ''
-summary: ''
+summary: This commentary considers how genome-wide association studies are extending research on drug-induced
+  liver injury beyond the HLA region.
 authors:
-- Galen EB Wright
+- admin
 - Britt I Drögemöller
-- Colin JD Ross
+- Colin J D Ross
 - Bruce C Carleton
-tags: []
+tags:
+- Pharmacogenomics
+- Liver injury
+- Genome-wide association studies
 categories: []
-date: '2019-01-01'
-lastmod: 2022-12-12T11:58:24-06:00
+date: '2019-10-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:24.173370Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Gastroenterology*'
+author_display_names:
+- Galen E.B. Wright
+- Britt I. Drögemöller
+- Colin J.D. Ross
+- Bruce C. Carleton
+author_types:
+- Person
+- Person
+- Person
+- Person
+publisher: Elsevier BV
+citation_publication_date: 2019/10
+publication_date_precision: month
+publication_date_display: October 2019
+volume: '157'
+issue: '4'
+pages: 1167-1168
 ---
+
+## Study overview
+
+This commentary considers how genome-wide association studies are extending research on drug-induced liver injury beyond the HLA region.

@@ -63,8 +63,8 @@ user_groups:
 - Alumni
 
 ---
-I am a Genetics Hons Student in my fourth year. I am really interested in the field of bioinformatics in general. 
 
+Dhruv worked in the Wright Lab as a fourth-year Genetics Honours student, with a broad interest in bioinformatics.
 
 **Hobbies:**
 - Reading books

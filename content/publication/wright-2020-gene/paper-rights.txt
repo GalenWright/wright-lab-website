@@ -1,0 +1,31 @@
+Gene expression profiles complement the analysis of genomic modifiers of the clinical onset of Huntington disease
+
+Authors: Galen E B Wright; Nicholas S Caron; Bernard Ng; Lorenzo Casal; William Casazza; Xiaohong Xu; Jolene Ooi; Mahmoud A Pouladi; Sara Mostafavi; Colin J D Ross; Michael R Hayden
+Journal / source: Human Molecular Genetics
+Publication year in website record: 2020
+DOI: https://doi.org/10.1093/hmg/ddaa184
+Website: https://galenwrightlab.com/publication/wright-2020-gene/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher PDF / version of record
+Licence / permission basis: CC BY-NC 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by-nc/4.0/
+Embargo / timing: No embargo under the article's open licence.
+
+Evidence:
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7530525/fullTextXML
+https://api.crossref.org/works/10.1093/hmg/ddaa184
+
+Assessment: The downloaded OUP journal PDF and article XML explicitly carry CC BY-NC 4.0. Title, DOI and publisher formatting were verified. Noncommercial redistribution is allowed with attribution.
+
+PDF source / candidate: https://pmc-oa-opendata.s3.amazonaws.com/PMC7530525.1/PMC7530525.1.pdf?md5=7b6c4b7c5de72e91afb84f0fa5e64b39
+File in this package: ready-to-add/content/publication/wright-2020-gene/paper.pdf
+SHA-256: 236db94802de9e3c06b8124e35f1de8816f649bc4f16415251efd83ea85bc31c
+
+Next action: Upload the publisher PDF on the noncommercial lab website with full citation, DOI and CC BY-NC 4.0 licence link.
+
+Download source credit: PubMed Central, U.S. National Library of Medicine; retrieved 1 December 2026.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Gene expression profiles complement the analysis of genomic modifiers of the clinical onset of Huntington disease. Galen E B Wright; Nicholas S Caron; Bernard Ng; Lorenzo Casal; William Casazza; Xiaohong Xu; Jolene Ooi; Mahmoud A Pouladi; Sara Mostafavi; Colin J D Ross; Michael R Hayden. Human Molecular Genetics (2020). https://doi.org/10.1093/hmg/ddaa184. Shared under CC BY-NC 4.0. https://creativecommons.org/licenses/by-nc/4.0/

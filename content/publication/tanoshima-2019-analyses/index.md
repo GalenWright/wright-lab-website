@@ -1,46 +1,76 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: 'Analyses of adverse drug reactions--nationwide active surveillance network:
-  Canadian pharmacogenomics network for drug safety database'
+doi: 10.1002/jcph.1336
+title: 'Analyses of Adverse Drug Reactions–Nationwide Active Surveillance Network: Canadian Pharmacogenomics
+  Network for Drug Safety Database'
 subtitle: ''
-summary: ''
+summary: This study characterizes medication and adverse-reaction reports collected by the Canadian Pharmacogenomics
+  Network for Drug Safety. It describes the clinical scope of the surveillance resource and identifies
+  opportunities to investigate predictors of drug toxicity.
 authors:
 - Reo Tanoshima
 - Amna Khan
 - Agnieszka K Biala
 - Jessica N Trueman
 - Britt I Drögemöller
-- Galen EB Wright
+- admin
 - Jafar S Hasbullah
 - Gabriella SS Groeneweg
-- Colin JD Ross
+- Colin J D Ross
 - Bruce C Carleton
-- ' others'
-tags: []
+- Canadian Pharmacogenomics Network for Drug Safety Consortium
+tags:
+- Pharmacogenomics
+- Drug safety
+- Adverse drug reactions
 categories: []
-date: '2019-01-01'
-lastmod: 2022-12-12T11:58:23-06:00
+date: '2019-03-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:23.261171Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*The Journal of Clinical Pharmacology*'
+author_display_names:
+- Reo Tanoshima
+- Amna Khan
+- Agnieszka K. Biala
+- Jessica N. Trueman
+- Britt I. Drögemöller
+- Galen E. B. Wright
+- Jafar S. Hasbullah
+- Gabriella S. S. Groeneweg
+- Colin J. D. Ross
+- Bruce C. Carleton
+- Canadian Pharmacogenomics Network for Drug Safety Consortium
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Organization
+publisher: Wiley
+citation_publication_date: 2019/03
+publication_date_precision: month
+publication_date_display: March 2019
+publication_online_date: '2018-11-19'
+volume: '59'
+issue: '3'
+pages: 356-363
 ---
+
+## Study overview
+
+This study characterizes medication and adverse-reaction reports collected by the Canadian Pharmacogenomics Network for Drug Safety. It describes the clinical scope of the surveillance resource and identifies opportunities to investigate predictors of drug toxicity.

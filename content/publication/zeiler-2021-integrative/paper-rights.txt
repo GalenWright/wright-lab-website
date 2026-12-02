@@ -1,0 +1,28 @@
+Integrative Neuroinformatics for Precision Prognostication and Personalized Therapeutics in Moderate and Severe Traumatic Brain Injury
+
+Authors: Frederick A. Zeiler; Yasser Iturria-Medina; Eric P. Thelin; Alwyn Gomez; Jai J. Shankar; Ji Hyun Ko; Chase R. Figley; Galen E. B. Wright; Chris M. Anderson
+Journal / source: Frontiers in Neurology
+Publication year in website record: 2021
+DOI: https://doi.org/10.3389/fneur.2021.729184
+Website: https://galenwrightlab.com/publication/zeiler-2021-integrative/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.729184/full
+
+Assessment: The article copyright statement permits redistribution with author and journal credit. PDF licence hyperlinks identify CC BY 4.0.
+
+PDF source / candidate: https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.729184/pdf
+File in this package: ready-to-add/content/publication/zeiler-2021-integrative/paper.pdf
+SHA-256: 2354ea95957752ed63dff9912d8b511bfe96d79d95966f6b7400bed8f6235c6b
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Integrative Neuroinformatics for Precision Prognostication and Personalized Therapeutics in Moderate and Severe Traumatic Brain Injury. Frederick A. Zeiler; Yasser Iturria-Medina; Eric P. Thelin; Alwyn Gomez; Jai J. Shankar; Ji Hyun Ko; Chase R. Figley; Galen E. B. Wright; Chris M. Anderson. Frontiers in Neurology (2021). https://doi.org/10.3389/fneur.2021.729184. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,28 @@
+TCERG1L allelic variation is associated with cisplatin-induced hearing loss in childhood cancer, a PanCareLIFE study
+
+Authors: A. J. M. Meijer; F. A. Diepstraten; T. Langer; L. Broer; I. K. Domingo; E. Clemens; A. G. Uitterlinden; A. C. H. de Vries; M. van Grotel; W. P. Vermeij; R. A. Ozinga; H. Binder; J. Byrne; E. van Dulmen-den Broeder; M. L. Garrè; D. Grabow; P. Kaatsch; M. Kaiser; L. Kenborg; J. F. Winther; C. Rechnitzer; H. Hasle; T. Kepak; K. Kepakova; W. J. E. Tissing; A. L. F. van der Kooi; L. C. M. Kremer; J. Kruseova; S. M. F. Pluijm; C. E. Kuehni; H. J. H. van der Pal; R. Parfitt; C. Spix; A. Tillmanns; D. Deuster; P. Matulat; G. Calaminus; A. E. Hoetink; S. Elsner; J. Gebauer; R. Haupt; H. Lackner; C. Blattmann; S. J. C. M. M. Neggers; S. R. Rassekh; G. E. B. Wright; B. Brooks; A. P. Nagtegaal; B. I. Drögemöller; C. J. D. Ross; A. P. Bhavsar; A. G. am Zehnhoff-Dinnesen; B. C. Carleton; O. Zolk; M. M. van den Heuvel-Eibrink; PanCareLIFE Consortium; CPNDS Consortium
+Journal / source: npj Precision Oncology
+Publication year in website record: 2021
+DOI: https://doi.org/10.1038/s41698-021-00178-z
+Website: https://galenwrightlab.com/publication/meijer-2021-tcerg-1-l/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.nature.com/articles/s41698-021-00178-z
+
+Assessment: The publisher Rights and permissions section and PDF licence statement both identify CC BY 4.0.
+
+PDF source / candidate: https://www.nature.com/articles/s41698-021-00178-z.pdf
+File in this package: ready-to-add/content/publication/meijer-2021-tcerg-1-l/paper.pdf
+SHA-256: c2a4f6b8c98844034b9ced5ab4173c95a9c625d657d67ea530b7862dae0754f2
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: TCERG1L allelic variation is associated with cisplatin-induced hearing loss in childhood cancer, a PanCareLIFE study. A. J. M. Meijer; F. A. Diepstraten; T. Langer; L. Broer; I. K. Domingo; E. Clemens; A. G. Uitterlinden; A. C. H. de Vries; M. van Grotel; W. P. Vermeij; R. A. Ozinga; H. Binder; J. Byrne; E. van Dulmen-den Broeder; M. L. Garrè; D. Grabow; P. Kaatsch; M. Kaiser; L. Kenborg; J. F. Winther; C. Rechnitzer; H. Hasle; T. Kepak; K. Kepakova; W. J. E. Tissing; A. L. F. van der Kooi; L. C. M. Kremer; J. Kruseova; S. M. F. Pluijm; C. E. Kuehni; H. J. H. van der Pal; R. Parfitt; C. Spix; A. Tillmanns; D. Deuster; P. Matulat; G. Calaminus; A. E. Hoetink; S. Elsner; J. Gebauer; R. Haupt; H. Lackner; C. Blattmann; S. J. C. M. M. Neggers; S. R. Rassekh; G. E. B. Wright; B. Brooks; A. P. Nagtegaal; B. I. Drögemöller; C. J. D. Ross; A. P. Bhavsar; A. G. am Zehnhoff-Dinnesen; B. C. Carleton; O. Zolk; M. M. van den Heuvel-Eibrink; PanCareLIFE Consortium; CPNDS Consortium. npj Precision Oncology (2021). https://doi.org/10.1038/s41698-021-00178-z. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

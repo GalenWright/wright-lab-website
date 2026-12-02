@@ -1,0 +1,28 @@
+The global spectrum of protein-coding pharmacogenomic diversity
+
+Authors: G E B Wright; B Carleton; M R Hayden; C J D Ross
+Journal / source: The Pharmacogenomics Journal
+Publication year in website record: 2018
+DOI: https://doi.org/10.1038/tpj.2016.77
+Website: https://galenwrightlab.com/publication/wright-2018-global/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY-NC-SA 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.nature.com/articles/tpj201677.pdf
+
+Assessment: The original publisher PDF explicitly identifies CC BY-NC-SA 4.0 on its last page. Noncommercial redistribution of the unchanged PDF is permitted with attribution and the licence preserved.
+
+PDF source / candidate: https://www.nature.com/articles/tpj201677.pdf
+File in this package: ready-to-add/content/publication/wright-2018-global/paper.pdf
+SHA-256: 0fa84ed7dcc5d61d55e392be5096b11e6f6c1479510e902576cfa8b97a68dde2
+
+Next action: Ready for the noncommercial lab website: upload the unchanged PDF, retain attribution and CC BY-NC-SA 4.0 notice, and link that licence. Do not apply a conflicting site licence to the article.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: The global spectrum of protein-coding pharmacogenomic diversity. G E B Wright; B Carleton; M R Hayden; C J D Ross. The Pharmacogenomics Journal (2018). https://doi.org/10.1038/tpj.2016.77. Shared under CC BY-NC-SA 4.0. https://creativecommons.org/licenses/by-nc-sa/4.0/

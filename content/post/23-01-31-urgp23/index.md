@@ -1,34 +1,29 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "New Funding: University Research Grants Program"
-subtitle: ""
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2023-01-31T12:40:29-06:00
-lastmod: 2023-01-31T12:40:29-06:00
-featured: false
+title: University Research Grants Program supports our repeat expansion research
+subtitle: ''
+summary: A $10,000 University of Manitoba grant supports population screening of RFC1 repeat expansions.
+date: '2023-01-31T12:40:29-06:00'
+lastmod: '2023-01-31T12:40:29-06:00'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Funding
+tags:
+- Funding
+- Repeat expansions
+- Genomics
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-The group received a University of Manitoba Internal Grant ($10,000) for our new project: Population screening of *RFC1* expansions related to an underreported ataxia.
 
-This project aims to establish a genotyping platform for the causative mutation linked to an movement disorder, **C**erebellar **A**taxia, **N**europathy, **V**estibular **A**reflexia **S**yndrome (CANVAS).
+Our lab has received **$10,000 through the University of Manitoba’s University Research Grants Program** for the project *Population screening of RFC1 expansions related to an underreported ataxia*.
 
-This work is in collaboration with Dr. Britt Drögemöller (CRC in Pharamacogenomics and Precision Medicine).
+The project aims to establish a genotyping platform for disease-associated repeat expansions in *RFC1*.
+
+This work is a collaboration with Dr. Britt Drögemöller, Canada Research Chair in Pharmacogenomics and Precision Medicine.

@@ -30,6 +30,12 @@ interests:
 #    institution: University of x
 #    year: 202x
 
+education:
+  courses:
+  - course: Bachelor of Health Sciences (with Distinction)
+    institution: University of Manitoba
+    year: 2023
+
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -63,11 +69,15 @@ user_groups:
 - Alumni
 
 ---
-I'm a Bachelor of Health Sciences student interested in studying genetic indicators and mechanisms of different neurological disorders.
 
-**Awards/fellowships:**
-- NSERC Undergraduate Student Research Award
-- University of Manitoba Undergraduate Research Award (*offered*)
+Jerni worked in the Wright Lab as a Bachelor of Health Sciences student, with an interest in studying genetic indicators and mechanisms of neurological disorders. Jerni graduated with a Bachelor of Health Sciences with Distinction from the University of Manitoba in 2023.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2022:** NSERC Undergraduate Student Research Award.
+- **2022:** University of Manitoba Undergraduate Research Award (offered).
 
 **Hobbies:**
 - Acting

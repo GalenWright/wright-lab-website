@@ -1,0 +1,28 @@
+Ethical and legal implications of whole genome and whole exome sequencing in African populations
+
+Authors: Galen EB Wright; Pieter GJ Koornhof; Adebowale A Adeyemo; Nicki Tiffin
+Journal / source: BMC Medical Ethics
+Publication year in website record: 2013
+DOI: https://doi.org/10.1186/1472-6939-14-21
+Website: https://galenwrightlab.com/publication/wright-2013-ethical/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 2.0
+Licence / permission URL: https://creativecommons.org/licenses/by/2.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://link.springer.com/article/10.1186/1472-6939-14-21
+
+Assessment: The publisher Rights and permissions section and first-page PDF notice explicitly identify CC BY 2.0.
+
+PDF source / candidate: https://link.springer.com/content/pdf/10.1186/1472-6939-14-21.pdf
+File in this package: ready-to-add/content/publication/wright-2013-ethical/paper.pdf
+SHA-256: 3c38ab3c4401fb08aef987fc3bcb4015b13fb9380419f283e51631ddbb2f0bc2
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Ethical and legal implications of whole genome and whole exome sequencing in African populations. Galen EB Wright; Pieter GJ Koornhof; Adebowale A Adeyemo; Nicki Tiffin. BMC Medical Ethics (2013). https://doi.org/10.1186/1472-6939-14-21. Shared under CC BY 2.0. https://creativecommons.org/licenses/by/2.0/

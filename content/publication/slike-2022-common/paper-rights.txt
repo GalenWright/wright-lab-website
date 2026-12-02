@@ -1,0 +1,28 @@
+Common huntingtin-related genetic variation is associated with neurobiological and aging traits in humans
+
+Authors: Alana N. Slike; Galen E. B. Wright
+Journal / source: Cell Death Discovery
+Publication year in website record: 2022
+DOI: https://doi.org/10.1038/s41420-022-01114-1
+Website: https://galenwrightlab.com/publication/slike-2022-common/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.nature.com/articles/s41420-022-01114-1
+
+Assessment: The publisher Rights and permissions section and PDF licence statement both identify CC BY 4.0.
+
+PDF source / candidate: https://www.nature.com/articles/s41420-022-01114-1.pdf
+File in this package: ready-to-add/content/publication/slike-2022-common/paper.pdf
+SHA-256: 48da917ad5423025d5fecfcae1bbbc0572dab63dc7272f749345394c64d7190b
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Common huntingtin-related genetic variation is associated with neurobiological and aging traits in humans. Alana N. Slike; Galen E. B. Wright. Cell Death Discovery (2022). https://doi.org/10.1038/s41420-022-01114-1. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

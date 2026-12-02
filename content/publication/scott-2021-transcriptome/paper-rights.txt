@@ -1,0 +1,28 @@
+Transcriptome-wide association study uncovers the role of essential genes in anthracycline-induced cardiotoxicity
+
+Authors: Erika N. Scott; Galen E. B. Wright; Britt I. Drögemöller; Jafar S. Hasbullah; Erandika P. Gunaretnam; Fudan Miao; Amit P. Bhavsar; Fei Shen; Bryan P. Schneider; Bruce C. Carleton; Colin J. D. Ross
+Journal / source: npj Genomic Medicine
+Publication year in website record: 2021
+DOI: https://doi.org/10.1038/s41525-021-00199-4
+Website: https://galenwrightlab.com/publication/scott-2021-transcriptome/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.nature.com/articles/s41525-021-00199-4
+
+Assessment: The publisher Rights and permissions section and PDF licence statement both identify CC BY 4.0.
+
+PDF source / candidate: https://www.nature.com/articles/s41525-021-00199-4.pdf
+File in this package: ready-to-add/content/publication/scott-2021-transcriptome/paper.pdf
+SHA-256: 9193ba9caf031cf75f79b72b590346bf451725585ea38b2e71608d32cc2262aa
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Transcriptome-wide association study uncovers the role of essential genes in anthracycline-induced cardiotoxicity. Erika N. Scott; Galen E. B. Wright; Britt I. Drögemöller; Jafar S. Hasbullah; Erandika P. Gunaretnam; Fudan Miao; Amit P. Bhavsar; Fei Shen; Bryan P. Schneider; Bruce C. Carleton; Colin J. D. Ross. npj Genomic Medicine (2021). https://doi.org/10.1038/s41525-021-00199-4. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,29 @@
+Characterization of CYP2B6 and CYP2A6 Pharmacogenetic Variation in Sub-Saharan African Populations
+
+Authors: David Twesigomwe; Britt I. Drögemöller; Galen E. B. Wright; Clement Adebamowo; Godfred Agongo; Palwendé R. Boua; Mogomotsi Matshaba; Maria Paximadis; Michèle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Zané Lombard; Scott Hazelhurst
+Journal / source: Clinical Pharmacology & Therapeutics
+Publication year in website record: 2024
+DOI: https://doi.org/10.1002/cpt.3124
+Website: https://galenwrightlab.com/publication/twesigomwe-2024-characterization/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher PDF with institutional repository cover sheet
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under the article's open licence.
+
+Evidence:
+https://wiredspace.wits.ac.za/server/api/core/bitstreams/642fe57d-c21f-4489-b4d8-434b006fcde3/content
+https://api.crossref.org/works/10.1002/cpt.3124
+
+Assessment: The Wits institutional repository supplies the full typeset journal PDF with a repository cover sheet. The article itself states Creative Commons Attribution redistribution rights; publisher Crossref metadata specifies CC BY 4.0. DOI and title verified.
+
+PDF source / candidate: https://wiredspace.wits.ac.za/server/api/core/bitstreams/642fe57d-c21f-4489-b4d8-434b006fcde3/content
+File in this package: ready-to-add/content/publication/twesigomwe-2024-characterization/paper.pdf
+SHA-256: 30d91cf2cda0c36fb620c6bc0b9cd82d7a441b10aaf773142b4a51d84d7d6cdf
+
+Next action: Upload the unchanged PDF with attribution and CC BY 4.0 licence link.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Characterization of CYP2B6 and CYP2A6 Pharmacogenetic Variation in Sub-Saharan African Populations. David Twesigomwe; Britt I. Drögemöller; Galen E. B. Wright; Clement Adebamowo; Godfred Agongo; Palwendé R. Boua; Mogomotsi Matshaba; Maria Paximadis; Michèle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Zané Lombard; Scott Hazelhurst. Clinical Pharmacology & Therapeutics (2024). https://doi.org/10.1002/cpt.3124. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/ This copy includes its University of the Witwatersrand repository cover sheet.

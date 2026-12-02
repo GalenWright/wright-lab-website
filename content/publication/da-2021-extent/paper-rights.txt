@@ -1,0 +1,28 @@
+The Extent and Impact of Variation in ADME Genes in Sub-Saharan African Populations
+
+Authors: Jorge E. B. da Rocha; Houcemeddine Othman; Gerrit Botha; Laura Cottino; David Twesigomwe; Samah Ahmed; Britt I. Drögemöller; Faisal M. Fadlelmola; Philip Machanick; Mamana Mbiyavanga; Sumir Panji; Galen E. B. Wright; Clement Adebamowo; Mogomotsi Matshaba; Michéle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Sandra Baldwin; Mathias Chiano; Charles Cox; Annette S. Gross; Pamela Thomas; Francisco-Javier Gamo; Scott Hazelhurst
+Journal / source: Frontiers in Pharmacology
+Publication year in website record: 2021
+DOI: https://doi.org/10.3389/fphar.2021.634016
+Website: https://galenwrightlab.com/publication/da-2021-extent/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.634016/full
+
+Assessment: The article copyright statement permits redistribution with author and journal credit. PDF licence hyperlinks identify CC BY 4.0.
+
+PDF source / candidate: https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.634016/pdf
+File in this package: ready-to-add/content/publication/da-2021-extent/paper.pdf
+SHA-256: cd7bf01e0135e3e71972abbe625af46fdea0e8391fa69d1f19739da2d6e0dacb
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: The Extent and Impact of Variation in ADME Genes in Sub-Saharan African Populations. Jorge E. B. da Rocha; Houcemeddine Othman; Gerrit Botha; Laura Cottino; David Twesigomwe; Samah Ahmed; Britt I. Drögemöller; Faisal M. Fadlelmola; Philip Machanick; Mamana Mbiyavanga; Sumir Panji; Galen E. B. Wright; Clement Adebamowo; Mogomotsi Matshaba; Michéle Ramsay; Gustave Simo; Martin C. Simuunza; Caroline T. Tiemessen; Sandra Baldwin; Mathias Chiano; Charles Cox; Annette S. Gross; Pamela Thomas; Francisco-Javier Gamo; Scott Hazelhurst. Frontiers in Pharmacology (2021). https://doi.org/10.3389/fphar.2021.634016. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

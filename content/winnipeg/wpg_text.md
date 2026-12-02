@@ -13,19 +13,23 @@ weight: 11
 title: Winnipeg / Treaty 1
 
 # Section subtitle
-subtitle: <i>One Great City!</i>
+subtitle: One Great City!
 
 # Section design
 design:
   # Use a 1-column layout
   columns: "1"
+  css_style: "font-size: max(1rem, 16px)"
+  spacing:
+    padding: ['40px', '0', '40px', '0']
   # Use a dark navy background with light text.
   background:
     color: 
     text_color_light: true
 ---
 
-The [City of Winnipeg](https://www.tourismwinnipeg.com/), located where the Red and Assiniboine Rivers meet, is recognized for its vibrant, multicultural community and diverse culture. The city, with a growing population of more than 766,000, is home to internationally renowned festivals, galleries and museums, the historic Exchange District and The Forks, and ever-expanding research, education, and business sectors. <span style="color:#7BAFD4">**Notably, *The Globe and Mail* [recently ranked](https://www.theglobeandmail.com/investing/article-most-livable-cities-canada-2023/) Winnipeg as the 3rd most livable city in Canada in 2023.**</span> From the Hudson Bay waters, across the farmland fields, to the pulse of the cities and towns, [The Province of Manitoba's](https://www.travelmanitoba.com/) people and places - its 100,000 lakes, 92 provincial parks, winding river valleys and storied prairie skies - inspire.
+[Winnipeg](https://www.tourismwinnipeg.com/), located where the Red and Assiniboine Rivers meet, is home to [more than 800,000 people](https://www.winnipeg.ca/news/2026-01-20-statistics-canada-winnipeg-tops-850000-residents). The city is known for its multicultural community, festivals, galleries and museums, the historic Exchange District and The Forks.
 
-### Considerations for selecting the University of Manitoba for graduate studies
-The University of Manitoba is one of 15 Canadian public research universities known as the U15. These institutions undertake 80% of Canadian university research activities. Further, the University of Manitoba has an active neuroscience community, which includes the [Manitoba Neuroscience Network (MNN)](https://manitobaneuroscience.ca/). Finally, Winnipeg remains one of the most affordable major cities in the country.
+<span style="color:#7BAFD4">**Winnipeg has been ranked the third most livable city in Canada by [The Globe and Mail](https://www.theglobeandmail.com/investing/article-most-livable-cities-canada-2023/).**</span>
+
+Across [Manitoba](https://www.travelmanitoba.com/), [more than 100,000 lakes](https://www.gov.mb.ca/sd/water/lakes-beaches-rivers/index.html) and [93 provincial parks](https://www.gov.mb.ca/sd/parks/index.html) offer places to hike, camp and explore.

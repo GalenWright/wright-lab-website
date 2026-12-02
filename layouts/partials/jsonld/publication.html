@@ -1,0 +1,76 @@
+{{/* Publication-only structured data. Bibliographic facts are kept separate
+     from Hugo's repository import timestamps and the website's publisher. */}}
+{{- $page := .page -}}
+{{- $summary := .summary -}}
+{{- $pub_types := $page.Params.publication_types | default slice -}}
+{{- $schema_type := "ScholarlyArticle" -}}
+{{- $container_type := "Periodical" -}}
+{{- if in $pub_types "chapter" -}}
+  {{- $schema_type = "Chapter" -}}
+  {{- $container_type = "Book" -}}
+{{- else if in $pub_types "article" -}}
+  {{- $container_type = "WebSite" -}}
+{{- end -}}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" $schema_type
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink)
+  "url" $page.Permalink
+  "headline" ($page.Title | plainify | htmlUnescape)
+-}}
+{{- $authors := slice -}}
+{{- $author_types := $page.Params.author_types | default slice -}}
+{{- $author_names := partial "functions/get_publication_author_names" $page -}}
+{{- if and $author_types (ne (len $author_types) (len $author_names)) -}}
+  {{- errorf "author_types and author_display_names must have the same length: %s" $page.RelPermalink -}}
+{{- end -}}
+{{- range $index, $name := $author_names -}}
+  {{- $author_type := "Person" -}}
+  {{- if lt $index (len $author_types) -}}
+    {{- $author_type = index $author_types $index -}}
+  {{- end -}}
+  {{- $authors = $authors | append (dict "@type" $author_type "name" $name) -}}
+{{- end -}}
+{{- with $authors -}}
+  {{- $data = merge $data (dict "author" .) -}}
+{{- end -}}
+{{- with $page.Params.publication_date -}}
+  {{- if findRE `^\d{4}-\d{2}-\d{2}$` (printf "%v" .) -}}
+    {{- $data = merge $data (dict "datePublished" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $summary -}}
+  {{- $data = merge $data (dict "description" (plainify . | htmlUnescape)) -}}
+{{- end -}}
+{{- with $page.Params.doi -}}
+  {{- $doi_url := printf "https://doi.org/%s" . -}}
+  {{- $data = merge $data (dict "identifier" $doi_url "sameAs" $doi_url) -}}
+{{- end -}}
+{{- with $page.Params.publisher -}}
+  {{- $data = merge $data (dict "publisher" (dict "@type" "Organization" "name" .)) -}}
+{{- end -}}
+{{- with $page.Params.publication -}}
+  {{- $container := dict "@type" $container_type "name" (. | markdownify | plainify | htmlUnescape) -}}
+  {{- if eq $container_type "Periodical" -}}
+    {{- with $page.Params.volume -}}
+      {{- $container = dict "@type" "PublicationVolume" "volumeNumber" . "isPartOf" $container -}}
+    {{- end -}}
+    {{- with $page.Params.issue -}}
+      {{- $container = dict "@type" "PublicationIssue" "issueNumber" . "isPartOf" $container -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $data = merge $data (dict "isPartOf" $container) -}}
+{{- end -}}
+{{- with $page.Params.pages -}}
+  {{- $data = merge $data (dict "pagination" .) -}}
+{{- end -}}
+{{- with $page.Params.first_page -}}
+  {{- $data = merge $data (dict "pageStart" .) -}}
+{{- end -}}
+{{- with $page.Params.last_page -}}
+  {{- $data = merge $data (dict "pageEnd" .) -}}
+{{- end -}}
+{{- with (partial "blox-core/functions/get_featured_image.html" $page) -}}
+  {{- $data = merge $data (dict "image" (slice .Permalink)) -}}
+{{- end -}}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>

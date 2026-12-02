@@ -27,9 +27,9 @@ interests:
 
 education:
   courses:
-  - course: B.H.Sc. with concentration in Health Promotion and Education
+  - course: Bachelor of Health Studies (with Distinction), with concentration in Health Promotion and Education
     institution: University of Manitoba
-    year: In progress
+    year: 2024
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
@@ -63,12 +63,18 @@ highlight_name: false
 user_groups:
 - Alumni
 
+aliases:
+- /author/mason-a-hollebeke/
 ---
-I am a third-year undergraduate student in the Rady Faculty of Health Sciences at the University of Manitoba. Over the last two summers, I have been working on genetic modifiers of repeat expansion disorders and the genomic characteristics of genes associated with autism spectrum disorders. I am broadly interested in neurodevelopment in child health.
 
-**Awards/fellowships:**
-- ENRRICH Summer Studentship (2023)
-- University of Manitoba Undergraduate Research Award (2023)
+Mason worked in the Wright Lab over two summer placements while an undergraduate student in the Rady Faculty of Health Sciences at the University of Manitoba. The work focused on genetic modifiers of repeat expansion disorders and the genomic characteristics of genes associated with autism spectrum disorders. Mason graduated with a Bachelor of Health Studies with Distinction from the University of Manitoba in 2024. Mason’s broader research interests include neurodevelopment in child health.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2023:** ENRRICH Summer Studentship.
+- **2023:** University of Manitoba Undergraduate Research Award.
 
 **Hobbies:**
 - Fitness

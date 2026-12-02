@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: Ph.D. Student
+role: Ph.D. Candidate
 
 # Organizations/Affiliations
 organizations:
@@ -21,7 +21,7 @@ organizations:
 - name: ENRRICH Theme, CHRIM
   url: "https://www.enrrichresearch.ca/"
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Ph.D. candidate in Pharmacology and Therapeutics studying DNA repair in Rett syndrome.
 
 # List each interest with a dash
 interests:
@@ -62,16 +62,45 @@ user_groups:
 - Research Team
 
 # formatting: https://wowchemy.com/docs/content/writing-markdown-latex/
+aliases:
+- /author/alana-n-slike/
 ---
 
-I am a Ph.D. student in the Department of Pharmacology and Therapeutics at the University of Manitoba. For my project, I am focusing on DNA repair in the neurodevelopmental disorder, Rett syndrome. I recently graduated from the University of Winnipeg with a B.Sc. (Hons.) in Neuroscience. My undergraduate thesis investigated hypothalamic inflammation in aging and Alzheimer’s disease. While I am broadly interested in molecular biology, some specific research interests include neurodegenerative diseases, neurogenomics and precision medicine.
+Alana is a Ph.D. candidate in the Department of Pharmacology and Therapeutics at the University of Manitoba, studying DNA repair in the neurodevelopmental disorder Rett syndrome. Alana completed a B.Sc. (Hons.) in Neuroscience at the University of Winnipeg, with an undergraduate thesis investigating hypothalamic inflammation in aging and Alzheimer’s disease. Research interests include molecular biology, neurodegenerative diseases, neurogenomics, and precision medicine.
 
-**Awards/fellowships:**
-- University of Manitoba Graduate Studentship
-- Research Manitoba Master's Studentship (*offered*) 
-- CIHR Canada Graduate Scholarships – Master's Studentship
-- Graduate Enhancement of Tri-Agency Stipends (GETS) Program Award
-- Clive Greenway Presentation Award
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2026:** Mitacs and Stem Cell Network Industry-Based Internship.
+- **2024, 2025:** Rady Faculty of Health Sciences Studentship.
+- **2024, 2025:** Research Manitoba PhD Studentship.
+- **2024:** Dr. Mark Nickerson Graduate Entrance Scholarship in Pharmacology and Therapeutics.
+- **2024:** Rady Faculty of Health Sciences Top-up Award.
+- **2022:** CIHR Canada Graduate Scholarship - Master’s.
+- **2022:** CIHR top-up award.
+- **2022:** Research Manitoba Master’s Studentship (offered).
+- **2021:** University of Manitoba Graduate Fellowship.
+
+### Presentation awards and other recognitions
+
+- **2025:** Department of Pharmacology and Therapeutics nomination as a PhD presenter at the University of Manitoba Postdoctoral and Graduate Student Research Showcase.
+- **2024:** Ian R. Innes Memorial Prize for best PhD student presentation in the Pharmacology and Therapeutics Seminar Series.
+- **2023:** Clive Greenway Award for best student presentation in the departmental seminar series.
+
+### Travel awards
+
+- **2023, 2024, 2025:** Children's Hospital Research Institute of Manitoba Travel Award.
+- **2025:** Manitoba Neuroscience Network Travel Award.
+- **2021, 2023, 2025:** University of Manitoba Department of Pharmacology and Therapeutics Travel Award.
+- **2023, 2025:** University of Manitoba Faculty of Graduate Studies Travel Award.
+- **2023:** University of Manitoba Graduate Student Association Travel Award.
+- **2022:** Canadian Society of Pharmacology and Therapeutics Travel Award.
+- **2022:** Nick Shepel Neuroscience Trainee Travel Award.
+
+### Additional recognitions
+
+- Graduate Enhancement of Tri-Agency Stipends (GETS) Program Award.
 
 **Hobbies:**
 - Cooking

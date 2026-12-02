@@ -67,14 +67,18 @@ user_groups:
 - Alumni
 
 ---
-I am a Summer Co-op Research Student at Dr. Wright's lab. This is my third Co-op work semester as a B.Sc. Hons. (Co-op) in Genetics and Minor in Psychology. I am passionate about learning and applying molecular biology and genetic techniques and using bioinformatics to reduce the global burden of diseases. I am committed to utilizing my abilities to impact the quality of life of affected individuals positively.
 
-**Awards/fellowships:**
-- Stem Cell Network Summer Studentship Award (2023)
-- CHRIM Undergraduate Summer Studentship Award (2023)
+Pratyaksh worked in the Wright Lab as a Summer Co-op Research Student during a third co-op work semester in the B.Sc. Honours (Co-op) in Genetics program, with a minor in Psychology. Pratyaksh is interested in applying molecular biology, genetic techniques, and bioinformatics to reduce the global burden of disease and improve the quality of life of affected individuals.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2023:** CHRIM Undergraduate Summer Studentship.
+- **2023:** Stem Cell Network Undergraduate Summer Studentship.
 
 **Hobbies:**
-- Playing my guitar
+- Playing guitar
 - Playing Pokemon Go
 - Running
 

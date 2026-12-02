@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: Research Technician
+role: Ph.D. Student
 
 # Organizations/Affiliations
 organizations:
@@ -20,7 +20,7 @@ organizations:
   url: "https://manitobaneuroscience.ca/"
   
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Ph.D. student in the Wright Lab since September 2024.
 
 # List each interest with a dash
 interests:
@@ -28,11 +28,14 @@ interests:
 
 education:
   courses:
+  - course: Ph.D.
+    institution: University of Manitoba
+    year: In progress
   - course: M.Sc. in Immunology
     institution: University of Manitoba
     year: 2020
   - course: B.Sc. in Biochemistry and Microbiology
-    institution: University of Université de Saint-Boniface
+    institution: Université de Saint-Boniface
     year: 2018
 
 # Social/Academic Networking
@@ -68,10 +71,30 @@ user_groups:
 - Research Team
 
 ---
-Originally from Mali, I arrived in Canada in 2013 and completed a B.Sc. degree in Microbiology and Biochemistry with Honours from the Université de Saint-Boniface (2018). During my B.Sc., I met different co-op research appointments; the first was at JC Wilt Infectious Diseases Research Centre (2016), working on new techniques to detect HIV proteins. My second co-op was at the Saint Boniface Hospital Research Centre (2017), investigating the growth of dorsal root ganglion neurite outgrowth in the presence of forskolin. For further improvement, I completed an M.Sc. in Immunology (2020) with a thesis entitled *Modulatory effect of Chromofungin on Apoptosis and ER stress pathways.* My project was to understand the impact of Chromofungin, a chromogranin A-derived peptide, during the development of gut inflammation using a murine model of colitis on endoplasmic stress and apoptosis. I have received several awards, including Mindel & Tom Olenick Research Studentships in Medicine. I am interested in pharmacology reason why I joined the Wright Lab.
 
-**Awards/fellowships:** 
-- Mindel & Tom Olenick Research Studentships in Medicine
+Abdoulaye has been a Ph.D. student in the Wright Lab since September 2024.
+
+Originally from Mali, Abdoulaye arrived in Canada in 2013 and completed a B.Sc. degree in Microbiology and Biochemistry with Honours from the Université de Saint-Boniface in 2018. Undergraduate co-op research placements included work at the JC Wilt Infectious Diseases Research Centre in 2016 on new techniques to detect HIV proteins, followed by work at the Saint Boniface Hospital Research Centre in 2017 investigating dorsal root ganglion neurite outgrowth in the presence of forskolin. Abdoulaye then completed an M.Sc. in Immunology in 2020 with a thesis entitled *Modulatory effect of Chromofungin on Apoptosis and ER stress pathways.* The project examined the effects of chromofungin, a chromogranin A-derived peptide, on endoplasmic reticulum stress and apoptosis in a murine model of colitis. Abdoulaye has received several awards, including Mindel & Tom Olenick Research Studentships in Medicine. An interest in pharmacology led Abdoulaye to join the Wright Lab.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2024:** University of Manitoba Graduate Fellowship.
+
+### Presentation awards and other recognitions
+
+- **2025:** ENRRICH Research Day: Best PhD Poster.
+
+### Travel awards
+
+- **2025:** University of Manitoba Department of Pharmacology and Therapeutics Travel Award.
+- **2025:** University of Manitoba Faculty of Graduate Studies Travel Award.
+- **2023:** ApOC Conference Travel Award.
+
+### Additional recognitions
+
+- Mindel & Tom Olenick Research Studentships in Medicine.
 
 **Hobbies:** 
 - Soccer 

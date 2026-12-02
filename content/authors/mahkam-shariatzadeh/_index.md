@@ -28,7 +28,7 @@ education:
   courses:
   - course: B.Sc. Honours in Genetics
     institution: University of Manitoba
-    year: 2023
+    year: 2024
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
@@ -63,4 +63,5 @@ user_groups:
 - Co-supervised Alumni
 
 ---
-Mahkham was B.Sc. Honours (Genetics) Student working in the [Marcogliese Lab](https://www.marcoglieselab.com/), studying genetic modifiers of Rett syndrome using a fly model. They were co-supervised by the Wright Lab.
+
+Mahkam was a B.Sc. Honours (Genetics) student working in the [Marcogliese Lab](https://www.marcoglieselab.com/) in 2022–2023, studying genetic modifiers of Rett syndrome using a fly model. They were co-supervised by the Wright Lab. Mahkam graduated with a B.Sc. Honours in Genetics from the University of Manitoba in 2024.

@@ -1,12 +1,13 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Association of MB-COMT polymorphisms with schizophrenia-susceptibility and
-  symptom severity in an African cohort
+doi: 10.1016/j.pnpbp.2012.06.006
+title: Association of MB-COMT polymorphisms with schizophrenia-susceptibility and symptom severity in
+  an African cohort
 subtitle: ''
-summary: ''
+summary: This study investigates variation in the brain-expressed form of COMT in a South African Xhosa
+  schizophrenia cohort. Genetic association and reporter assays support links between promoter variation,
+  schizophrenia susceptibility, and negative symptom severity that warrant investigation in larger cohorts.
 authors:
-- Galen EB Wright
+- admin
 - Dana JH Niehaus
 - Lize van der Merwe
 - Liezl Koen
@@ -14,30 +15,52 @@ authors:
 - Craig J Kinnear
 - Britt I Drögemöller
 - Louise Warnich
-tags: []
+tags:
+- Psychiatric genetics
+- Schizophrenia
+- African genomics
 categories: []
-date: '2012-01-01'
-lastmod: 2022-12-12T11:58:20-06:00
+date: '2012-10-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:19.884616Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Progress in Neuro-Psychopharmacology and Biological Psychiatry*'
+author_display_names:
+- Galen E.B. Wright
+- Dana J.H. Niehaus
+- Lize van der Merwe
+- Liezl Koen
+- Lundi J. Korkie
+- Craig J. Kinnear
+- Britt I. Drögemöller
+- Louise Warnich
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Elsevier BV
+citation_publication_date: 2012/10
+publication_date_precision: month
+publication_date_display: October 2012
+volume: '39'
+issue: '1'
+pages: 163-169
 ---
+
+## Study overview
+
+This study investigates variation in the brain-expressed form of COMT in a South African Xhosa schizophrenia cohort. Genetic association and reporter assays support links between promoter variation, schizophrenia susceptibility, and negative symptom severity that warrant investigation in larger cohorts.

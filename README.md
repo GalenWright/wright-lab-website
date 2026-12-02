@@ -80,7 +80,20 @@ This site has been tested with:
 hugo v0.127.0+extended
 ```
 
-Using the extended version of Hugo is recommended.
+The extended version of Hugo is required by this theme. Netlify and GitHub Actions are both configured to use Hugo Extended 0.127.0; use the same version locally.
+
+## Automated checks
+
+GitHub Actions builds the site on pushes and pull requests. The build fails on warnings, including duplicate output paths. A subsequent check verifies internal page and asset targets, canonical and sitemap URLs, and consistency between publication citation metadata and structured data.
+
+Run the same checks locally with Hugo Extended 0.127.0 and Python 3.9 or newer:
+
+```bash
+hugo --gc --minify --printPathWarnings --panicOnWarning
+python3 scripts/check_site.py --public-dir public --base-url https://galenwrightlab.com/
+```
+
+The checker uses only Python's standard library and does not modify source files. It checks generated local links and files; it does not check external websites, section anchors, bibliographic accuracy or PDF redistribution rights.
 
 ## Deployment checklist
 
@@ -107,6 +120,7 @@ The following files are local or generated and should not be committed:
 
 ```text
 .DS_Store
+.Rhistory
 .hugo_build.lock
 public/
 resources/

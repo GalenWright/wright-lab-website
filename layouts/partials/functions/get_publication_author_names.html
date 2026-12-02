@@ -1,0 +1,10 @@
+{{/* Published names for bibliographic metadata; author IDs are only for profile links. */}}
+{{- $names := slice -}}
+{{- $display_names := .Params.author_display_names | default .Params.authors -}}
+{{- range $display_names -}}
+  {{- $name := trim (plainify . | htmlUnescape) " \t\r\n*†‡" -}}
+  {{- with $name -}}
+    {{- $names = $names | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- return $names -}}

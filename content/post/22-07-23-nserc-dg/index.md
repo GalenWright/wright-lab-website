@@ -1,32 +1,27 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "New Funding: NSERC Discovery Grant"
-subtitle: "Genomics of DNA repair in the brain"
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2022-07-23
-lastmod: 2022-07-23
-featured: false
+title: NSERC Discovery Grant supports research on DNA repair in the brain
+subtitle: Genomics of DNA repair in the brain
+summary: An NSERC Discovery Grant provides $152,500 for our research on the fundamental biology of DNA repair in the brain.
+date: '2022-07-23'
+lastmod: '2022-07-23'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Funding
+tags:
+- Funding
+- DNA repair
+- Genomics
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-The lab was awarded an NSERC Discovery Grant entitled, *Genomics of DNA repair in the brain* ($152,500).
 
-The long-term objective of my research program is to understand the fundamental biology of DNA repair in the brain. To elucidate this, I have developed a two-pronged approach that will make use of the following platforms: bioinformatic tools (i.e., computational analyses) and *in vitro* models (i.e., human stem cell-derived neural models). 
+Our lab has received an **NSERC Discovery Grant of $152,500** for the project *Genomics of DNA repair in the brain*.
+
+The long-term objective of our research program is to understand the fundamental biology of DNA repair in the brain. To investigate this, we have developed an approach that combines bioinformatic tools for computational analyses with *in vitro* models derived from human stem cells. These neural models will complement our computational work.

@@ -1,0 +1,30 @@
+Pharmacogenomic Research in South Africa: Lessons Learned and Future Opportunities in the Rainbow Nation
+
+Authors: Louise Warnich; Britt I Drögemöller; Michael S Pepper; Collet Dandara; Galen E B Wright
+Journal / source: Current Pharmacogenomics and Personalized Medicine
+Publication year in website record: 2011
+DOI: https://doi.org/10.2174/187569211796957575
+Website: https://galenwrightlab.com/publication/warnich-2011-pharmacogenomic/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 2.5
+Licence / permission URL: https://creativecommons.org/licenses/by/2.5/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3228231/fullTextXML
+
+Assessment: Article XML identifies CC BY 2.5 and Bentham copyright. PMC Cloud metadata marks the file as the published article, not an author manuscript. The downloaded publisher PDF matches the title and journal pages 191–207. A third-party index incorrectly labels it public domain; this review uses the article licence.
+
+PDF source / candidate: https://pmc-oa-opendata.s3.amazonaws.com/PMC3228231.1/PMC3228231.1.pdf
+File in this package: ready-to-add/content/publication/warnich-2011-pharmacogenomic/paper.pdf
+SHA-256: 5f8899db949c96fb0e8c637b329832b3877eaa5570b3fa1f43518c95d2aa1bf6
+
+Next action: Add the unchanged PDF with author/journal credit, DOI, and CC BY 2.5 link. Retain the Bentham copyright notice.
+
+Download source credit: PubMed Central, U.S. National Library of Medicine; retrieved 1 December 2026.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Pharmacogenomic Research in South Africa: Lessons Learned and Future Opportunities in the Rainbow Nation. Louise Warnich; Britt I Drögemöller; Michael S Pepper; Collet Dandara; Galen E B Wright. Current Pharmacogenomics and Personalized Medicine (2011). https://doi.org/10.2174/187569211796957575. Shared under CC BY 2.5. https://creativecommons.org/licenses/by/2.5/

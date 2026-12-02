@@ -1,40 +1,61 @@
 ---
-# Documentation: https://docs.hugoblox.com/managing-content/
-
-title: Short tandem repeats significantly contribute to the genetic architecture of
-  metabolic and sensory age-related hearing loss phenotypes
+doi: 10.64898/2026.02.17.26346449
+title: Short tandem repeats significantly contribute to the genetic architecture of metabolic and sensory
+  age-related hearing loss phenotypes
 subtitle: ''
-summary: ''
+summary: This preprint examines short tandem repeats in metabolic and sensory forms of age-related hearing
+  loss. Analyses of imputed repeat variation identify contributions to both traits and an association
+  at ARHGEF28, suggesting repeat variants deserve further investigation alongside single-nucleotide variants.
 authors:
 - Samah Ahmed
-- Kenneth I Vaden Jr
+- Kenneth I Vaden, Jr
 - Judy R Dubno
-- Galen EB Wright
+- admin
 - Britt I Drögemöller
-tags: []
+tags:
+- Hearing loss
+- Tandem repeats
+- Human genomics
 categories: []
-date: '2026-01-01'
-lastmod: 2026-06-11T10:44:58-05:00
+date: '2026-02-18'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2026-06-11T15:44:58.364344Z'
 publication_types:
-- '2'
+- article
 abstract: ''
 publication: '*medRxiv*'
+author_display_names:
+- Samah Ahmed
+- Kenneth I. Vaden, Jr.
+- Judy R. Dubno
+- Galen E.B. Wright
+- Britt I. Drögemöller
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: openRxiv
+citation_publication_date: 2026/02/18
+publication_date_precision: day
+publication_date_display: February 18, 2026
+publication_date: '2026-02-18'
+preprint_version: '1'
+pdf_version: preprint
+pdf_version_date: '2026-02-18'
+pdf_label: Preprint PDF
 ---
+
+## Study overview
+
+This preprint examines short tandem repeats in metabolic and sensory forms of age-related hearing loss. Analyses of imputed repeat variation identify contributions to both traits and an association at ARHGEF28, suggesting repeat variants deserve further investigation alongside single-nucleotide variants.
+
+This work is a preprint and has not been peer reviewed.

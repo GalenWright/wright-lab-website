@@ -30,6 +30,12 @@ bio:
 #    institution: University of x
 #    year: 202x
 
+education:
+  courses:
+  - course: B.Sc. Honours in Genetics
+    institution: University of Manitoba
+    year: 2024
+
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -63,4 +69,5 @@ user_groups:
 - Co-supervised Alumni
 
 ---
-I completed a Genetics Honours project in the Drögemöller Lab (co-supervised by the Wright Lab), which focused on determining how the landscape of human genomics research is changing and if the global research community adequately represented in this research.
+
+Bilal completed a Genetics Honours project in the Drögemöller Lab, co-supervised by the Wright Lab. The project focused on determining how the landscape of human genomics research is changing and whether the global research community is adequately represented. Bilal graduated with a B.Sc. Honours in Genetics from the University of Manitoba in 2024.

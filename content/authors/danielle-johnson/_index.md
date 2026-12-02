@@ -30,6 +30,12 @@ bio:
 #    institution: University of x
 #    year: 202x
 
+education:
+  courses:
+  - course: Ph.D.
+    institution: University of Liverpool
+    year: 2022
+
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -63,4 +69,5 @@ user_groups:
 - Co-supervised Alumni
 
 ---
-I completed a Mitacs-Globalink UK-Canada PhD exchange in the Drögemöller Lab (co-supervised by the Wright Lab), which focused on performing a systematic review and analysis of the use of polygenic scores in pharmacogenomics.
+
+Danielle completed a Mitacs-Globalink UK-Canada PhD exchange in the Drögemöller Lab, co-supervised by the Wright Lab. The project focused on a systematic review and analysis of the use of polygenic scores in pharmacogenomics. Danielle completed her Ph.D. at the University of Liverpool in 2022.

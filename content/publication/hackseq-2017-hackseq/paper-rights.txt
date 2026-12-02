@@ -1,0 +1,38 @@
+hackseq: Catalyzing collaboration between biological and computational scientists via hackathon
+
+Authors: hackseq Organizing Committee 2016
+Journal / source: F1000Research
+Publication year in website record: 2017
+DOI: https://doi.org/10.12688/f1000research.10964.1
+Website: https://galenwrightlab.com/publication/hackseq-2017-hackseq/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher PDF, version 1 (2017-02-28)
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under the article's open licence.
+
+Evidence:
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5381621/
+https://api.crossref.org/works/10.12688/f1000research.10964.1
+
+Assessment: The publisher PDF itself permits redistribution under Creative Commons Attribution; publisher-deposited Crossref metadata specifies CC BY 4.0. Download is version 1, matching the DOI currently on the site. Revised version 2 is also available.
+
+PDF source / candidate: https://pmc-oa-opendata.s3.amazonaws.com/PMC5381621.1/PMC5381621.1.pdf?md5=3840726dfba125536b72a00c990cf262
+File in this package: ready-to-add/content/publication/hackseq-2017-hackseq/paper.pdf
+SHA-256: 3b3e9896ac020dbfaecbcec6fb683883844cc66c00d545ee2096bc7da30dc958
+
+Next action: Upload with attribution and licence link. Prefer revised version 2 if updating the article DOI to 10.12688/f1000research.10964.2 at the same time. The alternative version 2 PDF is included under revisions-to-review/hackseq-2017-hackseq/; do not change the DOI for version 1 unless replacing its PDF with version 2.
+
+Download source credit: PubMed Central, U.S. National Library of Medicine; retrieved 1 December 2026.
+
+Alternative revision: https://doi.org/10.12688/f1000research.10964.2
+File: revisions-to-review/hackseq-2017-hackseq/version-2.pdf
+Licence: CC BY 4.0
+Licence URL: https://creativecommons.org/licenses/by/4.0/
+Source: https://pmc-oa-opendata.s3.amazonaws.com/PMC5381621.2/PMC5381621.2.pdf?md5=c11101aeefeb9a2c6054cbfb5b1afeb8
+Change the website's DOI/citation version if using this alternative PDF.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: hackseq: Catalyzing collaboration between biological and computational scientists via hackathon. hackseq Organizing Committee 2016. F1000Research (2017). https://doi.org/10.12688/f1000research.10964.1. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,62 @@
+{{/* Resolve an optional PDF without manufacturing links to absent bundle files.
+     An explicit url_pdf takes precedence. Otherwise use paper.pdf, then the
+     legacy basename.pdf convention. citation_url is only a same-bundle PDF
+     whose version is compatible with the publication record. */}}
+{{- $page := . -}}
+{{- $url := "" -}}
+{{- $citation_url := "" -}}
+{{- $resource := false -}}
+{{- $label := $page.Params.pdf_label | default (i18n "btn_pdf") | default "PDF" -}}
+
+{{- with $page.Params.url_pdf -}}
+  {{- $explicit := . -}}
+  {{- $parsed := urls.Parse $explicit -}}
+  {{- if in (slice "http" "https") $parsed.Scheme -}}
+    {{- $url = $explicit -}}
+  {{- else if not $parsed.Scheme -}}
+    {{- if not (hasPrefix $parsed.Path "/") -}}
+      {{- $resource = $page.Resources.GetMatch $parsed.Path -}}
+    {{- end -}}
+    {{- if not $resource -}}
+      {{- range $page.Resources.Match "*.pdf" -}}
+        {{- if eq $parsed.Path (urls.Parse .RelPermalink).Path -}}
+          {{- $resource = . -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $resource -}}
+      {{- $url = $resource.RelPermalink -}}
+    {{- else if and (hasPrefix $parsed.Path "/") (fileExists (path.Join "static" $parsed.Path)) -}}
+      {{- $url = $explicit | relURL -}}
+    {{- else -}}
+      {{- warnf "Publication PDF not found: %s refers to %q; PDF button omitted." $page.RelPermalink $explicit -}}
+    {{- end -}}
+  {{- else -}}
+    {{- warnf "Unsupported publication PDF URL: %s refers to %q; PDF button omitted." $page.RelPermalink $explicit -}}
+  {{- end -}}
+{{- else -}}
+  {{- $resource = $page.Resources.GetMatch "paper.pdf" -}}
+  {{- if not $resource -}}
+    {{- with $page.File -}}
+      {{- $resource = $page.Resources.GetMatch (printf "%s.pdf" .ContentBaseName) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- with $resource -}}
+    {{- $url = .RelPermalink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $resource -}}
+  {{- $pub_types := $page.Params.publication_types | default slice -}}
+  {{- $is_journal := or (in $pub_types "article-journal") (in $pub_types "2") -}}
+  {{- $is_preprint := in $pub_types "article" -}}
+  {{- $version_mismatch := or
+    (and $is_journal (eq $page.Params.pdf_version "preprint"))
+    (and $is_preprint (eq $page.Params.pdf_version "published"))
+  -}}
+  {{- if and (not $version_mismatch) (eq .MediaType.SubType "pdf") -}}
+    {{- $citation_url = .Permalink -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return (dict "url" $url "label" $label "citation_url" $citation_url) -}}

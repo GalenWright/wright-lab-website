@@ -1,35 +1,30 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: "Abdoulaye attends the Applied Organoid Core Workshop on Generation and Applications of Neural Organoids in Toronto"
-subtitle: ""
-summary: ""
-authors: []
-tags: []
-categories: []
-date: 2023-07-10T15:54:41-06:00
-lastmod: 2023-07-10T15:54:41-06:00
-featured: false
+title: Abdoulaye attends a neural organoid workshop in Toronto
+subtitle: ''
+summary: Abdoulaye receives a Stem Cell Network travel bursary to attend the Applied Organoid Core workshop on neural organoids.
+date: '2023-07-10T15:54:41-06:00'
+lastmod: '2023-07-10T15:54:41-06:00'
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
+featured: false
+authors: []
+profile: false
+reading_time: false
+categories:
+- Training
+tags:
+- Training
+- Funding
+- Trainees
+- Brain organoids
 image:
-  caption: ""
-  focal_point: ""
+  caption: ''
+  focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 ---
-Congratulations to [Abdoulaye](/author/abdoulaye-diarra) who was selected to attend the Applied Organoid Core Workshop on Generation and Applications of Neural Organoids in Toronto. He received a full travel bursary from the Stem Cell Network! <i class="fa-solid fa-hands-clapping"></i>
 
-See the [course description](https://sites.google.com/view/apoc-organoid-workshop/home): *"aims to provide knowledge dissemination of principles and best practices that will guide workshop applicants in their research pursuits to unravel complex biological questions using organoid-based systems as tools. 
-Participants will engage in an intensive and comprehensive four-day session that combines lectures from experts on the broad applications of organoids in discovery research with hands-on experience in the maintenance and propagation of hPSCs in culture, and the generation of neural organoids from stem cells."*
+Congratulations to [Abdoulaye](/author/abdoulaye-diarra), who was selected to attend the Applied Organoid Core Workshop on Generation and Applications of Neural Organoids in Toronto. He received a full travel bursary from the Stem Cell Network! <i class="fa-solid fa-hands-clapping"></i>
+
+The [four-day course](https://sites.google.com/view/apoc-organoid-workshop/home) combines expert lectures on organoids in discovery research with hands-on training in hPSC culture and the generation of neural organoids from stem cells.
 
 These valuable skills will be applied to projects across the lab!

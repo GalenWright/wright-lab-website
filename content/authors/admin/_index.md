@@ -6,7 +6,7 @@ title: Dr. Galen Wright
 superuser: true
 
 # Role/position
-role: Assistant Professor | Canada Research Chair in Neurogenomics
+role: Associate Professor | Canada Research Chair in Neurogenomics
 
 # Organizations/Affiliations
 organizations:
@@ -20,7 +20,7 @@ organizations:
   url: "https://www.enrrichresearch.ca/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Assistant professor and Canada Research Chair in Neurogenomics.
+bio: Associate Professor and Canada Research Chair in Neurogenomics at the University of Manitoba.
 
 interests:
   - Precision medicine
@@ -72,9 +72,15 @@ highlight_name: false
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
   - Principal Investigator
+aliases:
+- /author/galen-eb-wright/
+- /author/galen-e-b-wright/
+- /author/galen-wright/
+- /author/g-e-b-wright/
+- /author/geb-wright/
 ---
 
-I started as an Assistant Professor at the University of Manitoba in April 2020 and am currently a Canada Research Chair in *Neurogenomics*. I am also a principal investigator at the PrairieNeuro Research Centre in the Health Sciences Centre Winnipeg and a research scientist at the Children’s Hospital Foundation of Manitoba (CHRIM). I completed my Ph.D. in Genetics at Stellenbosch University and received additional training in computational biology at the South African National Bioinformatics Institute. I then conducted a postdoctoral fellowship at the University of British Columbia, where my research investigated drug-induced neurotoxicities and genetic modifiers of Huntington disease.
+Dr. Galen Wright is an Associate Professor and Canada Research Chair in *Neurogenomics* at the University of Manitoba and joined the university as an Assistant Professor in April 2020. Dr. Wright is also a principal investigator at the PrairieNeuro Research Centre in the Health Sciences Centre Winnipeg and a research scientist at the Children’s Hospital Research Institute of Manitoba (CHRIM). After completing a Ph.D. in Genetics at Stellenbosch University and receiving additional training in computational biology at the South African National Bioinformatics Institute, Dr. Wright conducted postdoctoral research at the University of British Columbia on drug-induced neurotoxicities and genetic modifiers of Huntington disease.
 
 **Select awards:**
 - Tier 2 Canada Research Chair in *Neurogenomics*

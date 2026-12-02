@@ -31,6 +31,12 @@ interests:
 #    institution: University of x
 #    year: 202x
 
+education:
+  courses:
+  - course: B.Sc. Honours (Co-op) in Genetics with a minor in Psychology
+    institution: University of Manitoba
+    year: 2023
+
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
@@ -64,12 +70,13 @@ user_groups:
 - Alumni
 
 ---
-I am pursuing my Honours Co-op degree in Genetics with a minor in Psychology at the University of Manitoba. Following my bachelor’s degree, I'm planning to pursue genetic counselling. My research interests align with bettering the diagnostics of rare disease sequencing.
+
+Claudia worked in the Wright Lab as a co-op student while pursuing an Honours Co-op degree in Genetics with a minor in Psychology at the University of Manitoba. Claudia graduated with a B.Sc. Honours in Genetics from the University of Manitoba in 2023. Research interests include improving rare disease diagnostics through sequencing.
 
 **Hobbies:**
 - Hiking
 - Genealogy 
-- Trying to grow my vinyl collection!
+- Collecting vinyl records
 
 **Favourite movie:**
 - Catch Me If You Can

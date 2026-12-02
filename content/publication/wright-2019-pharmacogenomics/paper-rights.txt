@@ -1,0 +1,31 @@
+Pharmacogenomics of Vincristine-Induced Peripheral Neuropathy Implicates Pharmacokinetic and Inherited Neuropathy Genes
+
+Authors: Galen E.B. Wright; Ursula Amstutz; Britt I. Drögemöller; Joanne Shih; Shahrad R. Rassekh; Michael R. Hayden; Bruce C. Carleton; Colin J.D. Ross; Canadian Pharmacogenomics Network for Drug Safety Consortium
+Journal / source: Clinical Pharmacology & Therapeutics
+Publication year in website record: 2019
+DOI: https://doi.org/10.1002/cpt.1179
+Website: https://galenwrightlab.com/publication/wright-2019-pharmacogenomics/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher PDF / version of record
+Licence / permission basis: CC BY-NC 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by-nc/4.0/
+Embargo / timing: No embargo under the article's open licence.
+
+Evidence:
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6519044/fullTextXML
+https://api.crossref.org/works/10.1002/cpt.1179
+
+Assessment: The downloaded final journal PDF and article XML explicitly carry CC BY-NC; publisher Crossref metadata specifies version 4.0. Noncommercial lab-website redistribution is permitted with attribution and licence terms retained.
+
+PDF source / candidate: https://pmc-oa-opendata.s3.amazonaws.com/PMC6519044.1/PMC6519044.1.pdf?md5=204d422e60195c1ba999b1b224c97b5d
+File in this package: ready-to-add/content/publication/wright-2019-pharmacogenomics/paper.pdf
+SHA-256: 8c71397bbb78871afe9b9103c8fb7b0aefe1a471a9df506f2de7d346c8397fd8
+
+Next action: Upload on the noncommercial lab website with full citation, DOI and CC BY-NC 4.0 licence link.
+
+Download source credit: PubMed Central, U.S. National Library of Medicine; retrieved 1 December 2026.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Pharmacogenomics of Vincristine-Induced Peripheral Neuropathy Implicates Pharmacokinetic and Inherited Neuropathy Genes. Galen E.B. Wright; Ursula Amstutz; Britt I. Drögemöller; Joanne Shih; Shahrad R. Rassekh; Michael R. Hayden; Bruce C. Carleton; Colin J.D. Ross; Canadian Pharmacogenomics Network for Drug Safety Consortium. Clinical Pharmacology & Therapeutics (2019). https://doi.org/10.1002/cpt.1179. Shared under CC BY-NC 4.0. https://creativecommons.org/licenses/by-nc/4.0/

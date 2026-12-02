@@ -10,7 +10,7 @@ authors:
 superuser: false
 
 # Role/position (e.g., Professor of Artificial Intelligence)
-role: M.Sc. Student
+role: M.Sc. Graduate (2025)
 
 # Organizations/Affiliations
 organizations:
@@ -22,7 +22,7 @@ organizations:
   url: "https://www.enrrichresearch.ca/"
   
 # Short bio (displayed in user profile at end of posts)
-bio: 
+bio: Completed M.Sc. work in Pharmacology and Therapeutics in December 2025; degree awarded in February 2026.
 
 # List each interest with a dash
 interests:
@@ -32,6 +32,9 @@ interests:
 
 education:
   courses:
+  - course: M.Sc. in Pharmacology and Therapeutics
+    institution: University of Manitoba
+    year: 2026
   - course: B.Sc. Honours in Genetics
     institution: University of Manitoba
     year: 2021
@@ -66,14 +69,23 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- Research Team
+- Alumni
 
 ---
-I am an M.Sc. student in the Department of Pharmacology and Therapeutics at the University of Manitoba. Research interests include neuroscience. 
 
-**Awards/fellowships:**
-- University of Manitoba Graduate Fellowship
-- CIHR Canada Graduate Scholarships – Master’s Studentship
+Paris completed the work for an M.Sc. in the Department of Pharmacology and Therapeutics at the University of Manitoba in December 2025 and was formally awarded the degree in February 2026. Research interests include neuroscience.
+
+## Awards and recognitions
+
+### Scholarships and fellowships
+
+- **2023:** CIHR Canada Graduate Scholarship - Master’s.
+- **2023:** CIHR top-up award.
+- **2022:** University of Manitoba Graduate Fellowship.
+
+### Travel awards
+
+- **2024:** Stem Cell Network Travel Award.
 
 **Hobbies:**
 - Snowboarding 

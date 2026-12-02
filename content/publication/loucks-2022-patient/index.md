@@ -1,46 +1,103 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Patient-specific genetic factors predict treatment failure in sofosbuvir-treated
-  patients with chronic hepatitis C
+doi: 10.1111/liv.15175
+title: Patient-specific genetic factors predict treatment failure in sofosbuvir-treated patients with
+  chronic hepatitis C
 subtitle: ''
-summary: ''
+summary: This study examines patient genetic factors associated with failure of sofosbuvir-based treatment
+  for hepatitis C in Canadian clinical cohorts. It identifies candidate associations involving drug activation
+  and interferon-lambda signaling that may help explain differences in treatment outcomes.
 authors:
 - Catrina M Loucks
 - Jennifer J Lin
 - Jessica N Trueman
 - Britt I Drögemöller
-- Galen EB Wright
+- admin
 - Wan-Chun Chang
 - Kathy H Li
 - Eric M Yoshida
 - Jo-Ann Ford
 - Samuel S Lee
-- ' others'
-tags: []
+- Pam Crotty
+- Richard B Kim
+- Bandar Al-Judaibi
+- Ute I Schwarz
+- Alnoor Ramji
+- Jeanette F Farivar
+- Edward Tam
+- Lori Lee Walston
+- Colin J D Ross
+- Bruce C Carleton
+tags:
+- Pharmacogenomics
+- Hepatitis C
+- Treatment response
 categories: []
-date: '2022-01-01'
-lastmod: 2022-12-12T11:58:26-06:00
+date: '2022-04-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:26.488448Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Liver International*'
+author_display_names:
+- Catrina M. Loucks
+- Jennifer J. Lin
+- Jessica N. Trueman
+- Britt I. Drögemöller
+- Galen E. B. Wright
+- Wan-Chun Chang
+- Kathy H. Li
+- Eric M. Yoshida
+- Jo-Ann Ford
+- Samuel S. Lee
+- Pam Crotty
+- Richard B. Kim
+- Bandar Al-Judaibi
+- Ute I. Schwarz
+- Alnoor Ramji
+- Jeanette F. Farivar
+- Edward Tam
+- Lori Lee Walston
+- Colin J. D. Ross
+- Bruce C. Carleton
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Wiley
+citation_publication_date: 2022/04
+publication_date_precision: month
+publication_date_display: April 2022
+publication_online_date: '2022-02-21'
+volume: '42'
+issue: '4'
+pages: 796-808
 ---
+
+## Study overview
+
+This study examines patient genetic factors associated with failure of sofosbuvir-based treatment for hepatitis C in Canadian clinical cohorts. It identifies candidate associations involving drug activation and interferon-lambda signaling that may help explain differences in treatment outcomes.

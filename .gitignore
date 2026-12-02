@@ -7,5 +7,6 @@ public/
 assets/jsconfig.json
 
 .DS_Store
+.Rhistory
 .hugo_build.lock
 resources/_gen/

@@ -1,13 +1,14 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: A pharmacogenomic investigation of the cardiac safety profile of ondansetron
-  in children and pregnant women
+doi: 10.1016/j.biopha.2022.112684
+title: A pharmacogenomic investigation of the cardiac safety profile of ondansetron in children and pregnant
+  women
 subtitle: ''
-summary: ''
+summary: This prospective study investigated genetic factors associated with QT-interval changes after
+  ondansetron in children and pregnant women. It did not detect an association with CYP2D6 activity score
+  in this cohort and identified candidate genetic signals for further investigation.
 authors:
-- Britt I Drögemöller*
-- Galen EB Wright*
+- Britt I Drögemöller
+- admin
 - Jessica Trueman
 - Kaitlyn Shaw
 - Michelle Staub
@@ -16,31 +17,115 @@ authors:
 - Michelle Higginson
 - Gabriella SS Groeneweg
 - James Brown
-- ' others'
-tags: []
+- Laura A Magee
+- Simon D Whyte
+- Nicholas West
+- Sonia M Brodie
+- Geert ’t Jong
+- Sara Israels
+- Howard Berger
+- Shinya Ito
+- Shahrad R Rassekh
+- Shubhayan Sanatani
+- Colin J D Ross
+- Bruce C Carleton
+tags:
+- Pharmacogenomics
+- Drug safety
+- Cardiac electrophysiology
 categories: []
-date: '2022-01-01'
-lastmod: 2022-12-12T11:58:26-06:00
+date: '2022-04-01'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:26.638911Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
 publication: '*Biomedicine & Pharmacotherapy*'
+author_display_names:
+- Britt I. Drögemöller
+- Galen E.B. Wright
+- Jessica Trueman
+- Kaitlyn Shaw
+- Michelle Staub
+- Shahnaz Chaudhry
+- Fudan Miao
+- Michelle Higginson
+- Gabriella S.S. Groeneweg
+- James Brown
+- Laura A. Magee
+- Simon D. Whyte
+- Nicholas West
+- Sonia M. Brodie
+- Geert ’t Jong
+- Sara Israels
+- Howard Berger
+- Shinya Ito
+- Shahrad R. Rassekh
+- Shubhayan Sanatani
+- Colin J.D. Ross
+- Bruce C. Carleton
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+author_notes:
+- Contributed equally
+- Contributed equally
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- ''
+- Jointly supervised
+- Jointly supervised; Corresponding author
+publisher: Elsevier Masson SAS
+citation_publication_date: 2022/04
+publication_date_precision: month
+publication_date_display: April 2022
+publication_online_date: '2022-02-08'
+volume: '148'
+article_number: '112684'
 ---
+
+## Study overview
+
+This prospective study investigated genetic factors associated with QT-interval changes after ondansetron in children and pregnant women. It did not detect an association with CYP2D6 activity score in this cohort and identified candidate genetic signals for further investigation.

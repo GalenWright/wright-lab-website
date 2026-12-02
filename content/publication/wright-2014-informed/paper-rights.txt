@@ -1,0 +1,28 @@
+Informed consent and ethical re-use of African genomic data
+
+Authors: Galen EB Wright; Adebowale A Adeyemo; Nicki Tiffin
+Journal / source: Human Genomics
+Publication year in website record: 2014
+DOI: https://doi.org/10.1186/s40246-014-0018-7
+Website: https://galenwrightlab.com/publication/wright-2014-informed/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://humgenomics.biomedcentral.com/track/pdf/10.1186/s40246-014-0018-7
+
+Assessment: The article landing page delegates the precise licence to its PDF. The original PDF first page explicitly identifies CC BY 4.0. The separate CC0 data waiver is not the article licence.
+
+PDF source / candidate: https://link.springer.com/content/pdf/10.1186/s40246-014-0018-7.pdf
+File in this package: ready-to-add/content/publication/wright-2014-informed/paper.pdf
+SHA-256: 11b36572b9c0e218d2f37177b815fa591a148b0eccf0582d4d980ade1e785b12
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Informed consent and ethical re-use of African genomic data. Galen EB Wright; Adebowale A Adeyemo; Nicki Tiffin. Human Genomics (2014). https://doi.org/10.1186/s40246-014-0018-7. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,59 @@
+{{/* Based on the pinned Blox v5 author renderer. Link canonical identities while
+     preserving each paper's published names and author order. */}}
+
+{{- $page := . -}}
+{{- $max_authors := 0 -}}
+{{- if reflect.IsMap . -}}
+  {{- $page = .page -}}
+  {{- $max_authors = .max_authors | default 0 -}}
+{{- end -}}
+{{- $taxonomy := "authors" }}
+{{- $display_names := $page.Params.author_display_names | default slice -}}
+{{- $terms := $page.GetTerms $taxonomy -}}
+{{- if and $display_names (ne (len $display_names) (len ($page.Param $taxonomy))) -}}
+  {{- errorf "author_display_names and authors must have the same length: %s" $page.RelPermalink -}}
+{{- end -}}
+{{- if and $display_names (ne (len $display_names) (len $terms)) -}}
+  {{- errorf "Publication authors must resolve to distinct, ordered identities: %s" $page.RelPermalink -}}
+{{- end -}}
+{{- $visible_count := len $terms -}}
+{{- if and (gt $max_authors 0) (lt $max_authors $visible_count) -}}
+  {{- $visible_count = $max_authors -}}
+{{- end -}}
+{{ if $page.Param $taxonomy }}
+  {{ range $index, $value := first $visible_count $terms }}
+    {{- $highlight_name := .Page.Params.highlight_name | default false -}}
+    {{- $display_name := .LinkTitle -}}
+    {{- if lt $index (len $display_names) -}}
+      {{- $display_name = index $display_names $index -}}
+    {{- end -}}
+
+    {{- if gt $index 0 }}, {{ end -}}
+    <span {{ if $highlight_name }}class="author-highlighted"{{end}}>
+      {{- if .RelPermalink -}}
+        <a href="{{.RelPermalink}}">{{ $display_name }}</a>
+      {{- else -}}
+        {{ $display_name }}
+      {{- end -}}
+    </span>
+    {{- if and (isset $page.Params "author_notes") (lt $index (len $page.Params.author_notes)) -}}
+      {{- with (index $page.Params.author_notes $index) -}}
+        <i class="author-notes fas fa-info-circle" data-toggle="tooltip" title="{{.}}" aria-label="{{.}}"></i>
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if lt $visible_count (len $terms) -}}
+    , <a href="{{ $page.RelPermalink }}" aria-label="View all {{ len $terms }} authors">et al.</a>
+    <span class="sr-only"> (Additional authors:
+      {{- range $offset, $value := after $visible_count $terms -}}
+        {{- if gt $offset 0 }}, {{ else }} {{ end -}}
+        {{- $index := add $visible_count $offset -}}
+        {{- if lt $index (len $display_names) -}}
+          {{- index $display_names $index -}}
+        {{- else -}}
+          {{- .LinkTitle -}}
+        {{- end -}}
+      {{- end -}}
+    )</span>
+  {{- end -}}
+{{- end -}}

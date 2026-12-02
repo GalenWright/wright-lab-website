@@ -1,0 +1,28 @@
+Outcome Definition Influences the Relationship between Genetic Polymorphisms of ERCC1, ERCC2, SLC22A2 and Cisplatin Nephrotoxicity in Adult Testicular Cancer Patients
+
+Authors: Zulfan Zazuli; Leila S. Otten; Britt I. Drögemöller; Mara Medeiros; Jose G. Monzon; Galen E. B. Wright; Christian K. Kollmannsberger; Philippe L. Bedard; Zhuo Chen; Karen A. Gelmon; Nicole McGoldrick; Abhijat Kitchlu; Susanne J. H. Vijverberg; Rosalinde Masereeuw; Colin J. D. Ross; Geoffrey Liu; Bruce C. Carleton; Anke H. Maitland-van der Zee
+Journal / source: Genes
+Publication year in website record: 2019
+DOI: https://doi.org/10.3390/genes10050364
+Website: https://galenwrightlab.com/publication/zazuli-2019-outcome/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by/4.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://www.mdpi.com/2073-4425/10/5/364
+
+Assessment: The article copyright statement and original PDF explicitly identify CC BY 4.0.
+
+PDF source / candidate: https://www.mdpi.com/2073-4425/10/5/364/pdf
+File in this package: ready-to-add/content/publication/zazuli-2019-outcome/paper.pdf
+SHA-256: f74572f4b673c8937da7f626f5eb02177b1b5232d5ed29c8e2293e26dc010a9b
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Outcome Definition Influences the Relationship between Genetic Polymorphisms of ERCC1, ERCC2, SLC22A2 and Cisplatin Nephrotoxicity in Adult Testicular Cancer Patients. Zulfan Zazuli; Leila S. Otten; Britt I. Drögemöller; Mara Medeiros; Jose G. Monzon; Galen E. B. Wright; Christian K. Kollmannsberger; Philippe L. Bedard; Zhuo Chen; Karen A. Gelmon; Nicole McGoldrick; Abhijat Kitchlu; Susanne J. H. Vijverberg; Rosalinde Masereeuw; Colin J. D. Ross; Geoffrey Liu; Bruce C. Carleton; Anke H. Maitland-van der Zee. Genes (2019). https://doi.org/10.3390/genes10050364. Shared under CC BY 4.0. https://creativecommons.org/licenses/by/4.0/

@@ -1,10 +1,11 @@
 ---
-# Documentation: https://wowchemy.com/docs/managing-content/
-
-title: Integrative neuroinformatics for precision prognostication and personalized
-  therapeutics in moderate and severe traumatic brain injury
+doi: 10.3389/fneur.2021.729184
+title: Integrative Neuroinformatics for Precision Prognostication and Personalized Therapeutics in Moderate
+  and Severe Traumatic Brain Injury
 subtitle: ''
-summary: ''
+summary: This review examines how genetic, protein, physiological, and imaging data could be integrated
+  to improve research on moderate and severe traumatic brain injury. It discusses analytical barriers
+  and future routes toward more individualized prognostic and therapeutic approaches.
 authors:
 - Frederick A Zeiler
 - Yasser Iturria-Medina
@@ -13,32 +14,56 @@ authors:
 - Jai J Shankar
 - Ji Hyun Ko
 - Chase R Figley
-- Galen EB Wright
+- admin
 - Chris M Anderson
-tags: []
+tags:
+- Traumatic brain injury
+- Neuroinformatics
+- Multi-omics
 categories: []
-date: '2021-01-01'
-lastmod: 2022-12-12T11:58:26-06:00
+date: '2021-09-07'
+lastmod: '2026-11-30'
 featured: false
 draft: false
-
-# Featured image
-# To use, add an image named `featured.jpg/png` to your page's folder.
-# Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
   caption: ''
   focal_point: ''
   preview_only: false
-
-# Projects (optional).
-#   Associate this post with one or more of your projects.
-#   Simply enter your project's folder or file name without extension.
-#   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
-#   Otherwise, set `projects = []`.
 projects: []
 publishDate: '2022-12-12T17:58:26.016175Z'
 publication_types:
-- '2'
+- article-journal
 abstract: ''
-publication: '*Frontiers in neurology*'
+publication: '*Frontiers in Neurology*'
+author_display_names:
+- Frederick A. Zeiler
+- Yasser Iturria-Medina
+- Eric P. Thelin
+- Alwyn Gomez
+- Jai J. Shankar
+- Ji Hyun Ko
+- Chase R. Figley
+- Galen E. B. Wright
+- Chris M. Anderson
+author_types:
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+- Person
+publisher: Frontiers Media SA
+citation_publication_date: 2021/09/07
+publication_date_precision: day
+publication_date_display: September 7, 2021
+publication_date: '2021-09-07'
+volume: '12'
+article_number: '729184'
 ---
+
+## Study overview
+
+This review examines how genetic, protein, physiological, and imaging data could be integrated to improve research on moderate and severe traumatic brain injury. It discusses analytical barriers and future routes toward more individualized prognostic and therapeutic approaches.

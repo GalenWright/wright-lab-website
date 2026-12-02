@@ -1,0 +1,28 @@
+Frequency of the loss of CAA interruption in the HTT CAG tract and implications for Huntington disease in the reduced penetrance range
+
+Authors: Hailey Findlay Black; Galen E.B. Wright; Jennifer A. Collins; Nicholas Caron; Chris Kay; Qingwen Xia; Larissa Arning; Emilia K. Bijlsma; Ferdinando Squitieri; Huu Phuc Nguyen; Michael R. Hayden
+Journal / source: Genetics in Medicine
+Publication year in website record: 2020
+DOI: https://doi.org/10.1038/s41436-020-0917-z
+Website: https://galenwrightlab.com/publication/findlay-2020-frequency/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY-NC-SA 4.0
+Licence / permission URL: https://creativecommons.org/licenses/by-nc-sa/4.0/
+Embargo / timing: No embargo; noncommercial and share-alike conditions apply.
+
+Evidence:
+https://www.gimjournal.org/article/S1098-3600%2821%2900810-8/fulltext
+
+Assessment: Title and DOI verified in downloaded publisher-formatted PDF. The PDF and Europe PMC full-text XML carry CC BY-NC-SA 4.0; publisher article information independently names the same licence.
+
+PDF source / candidate: https://europepmc.org/articles/PMC7708297?pdf=render
+File in this package: ready-to-add/content/publication/findlay-2020-frequency/paper.pdf
+SHA-256: bcbb9e845a9a56c9b1440b1d4dd46bd8fd2a1713298cdf4652be2cfe92df926a
+
+Next action: Ready to host unchanged for noncommercial use, retaining attribution, DOI and CC BY-NC-SA licence link.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Frequency of the loss of CAA interruption in the HTT CAG tract and implications for Huntington disease in the reduced penetrance range. Hailey Findlay Black; Galen E.B. Wright; Jennifer A. Collins; Nicholas Caron; Chris Kay; Qingwen Xia; Larissa Arning; Emilia K. Bijlsma; Ferdinando Squitieri; Huu Phuc Nguyen; Michael R. Hayden. Genetics in Medicine (2020). https://doi.org/10.1038/s41436-020-0917-z. Shared under CC BY-NC-SA 4.0. https://creativecommons.org/licenses/by-nc-sa/4.0/

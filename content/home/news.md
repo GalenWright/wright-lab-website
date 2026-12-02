@@ -2,13 +2,13 @@
 # Documentation: https://wowchemy.com/docs/page-builder/
 widget: pages
 headless: true
-weight: 50
+weight: 40
 
-title: Latest News
+title: Latest news
 subtitle:
 
 content:
-  count: 5
+  count: 4
   filters:
     author: ''
     category: ''
@@ -18,7 +18,16 @@ content:
   offset: 0
   order: desc
   page_type: post
+  archive:
+    enable: true
+    text: All news
+    link: /post/
+
 design:
-  view: 3
-  columns: '1'
+  view: card
+  columns: '2'
+  spacing:
+    padding: ['50px', '0', '50px', '0']
+
 ---
+

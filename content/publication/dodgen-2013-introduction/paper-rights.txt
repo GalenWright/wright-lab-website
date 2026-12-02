@@ -1,0 +1,28 @@
+Introduction of the AmpliChip CYP450 Test to a South African cohort: a platform comparative prospective cohort study
+
+Authors: Tyren M Dodgen; Warren E Hochfeld; Heidi Fickl; Sahle M Asfaha; Chrisna Durandt; Paul Rheeder; Britt I Drögemöller; Galen E B Wright; Louise Warnich; Christiaan DJ Labuschagne; Antoinette van Schalkwyk; Andrea Gaedigk; Michael S Pepper
+Journal / source: BMC Medical Genetics
+Publication year in website record: 2013
+DOI: https://doi.org/10.1186/1471-2350-14-20
+Website: https://galenwrightlab.com/publication/dodgen-2013-introduction/
+
+Review date: 2026-12-01
+Status: New original PDF
+Version: Publisher version of record
+Licence / permission basis: CC BY 2.0
+Licence / permission URL: https://creativecommons.org/licenses/by/2.0/
+Embargo / timing: No embargo under article licence
+
+Evidence:
+https://link.springer.com/article/10.1186/1471-2350-14-20
+
+Assessment: The publisher Rights and permissions section and first-page PDF notice explicitly identify CC BY 2.0.
+
+PDF source / candidate: https://link.springer.com/content/pdf/10.1186/1471-2350-14-20.pdf
+File in this package: ready-to-add/content/publication/dodgen-2013-introduction/paper.pdf
+SHA-256: 6ca8f51f858da9ec5472f632d6ef3c5ff7ea0858914739ba51fb53c3ec18df2d
+
+Next action: Ready to upload unchanged as paper.pdf in this publication folder. Preserve author, title, journal, DOI, copyright and licence notices; link the licence on the publication page.
+
+Suggested accompanying credit when posting:
+Publisher PDF of: Introduction of the AmpliChip CYP450 Test to a South African cohort: a platform comparative prospective cohort study. Tyren M Dodgen; Warren E Hochfeld; Heidi Fickl; Sahle M Asfaha; Chrisna Durandt; Paul Rheeder; Britt I Drögemöller; Galen E B Wright; Louise Warnich; Christiaan DJ Labuschagne; Antoinette van Schalkwyk; Andrea Gaedigk; Michael S Pepper. BMC Medical Genetics (2013). https://doi.org/10.1186/1471-2350-14-20. Shared under CC BY 2.0. https://creativecommons.org/licenses/by/2.0/
